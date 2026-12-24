@@ -1,0 +1,2174 @@
+[
+  {
+    "name": "accessible-board",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/accessible-board.tsx",
+    "exports": [
+      "AccessibleBoard"
+    ],
+    "props": [
+      "columns",
+      "itemsByColumn",
+      "getItemId",
+      "getItemLabel",
+      "renderCard",
+      "onMove",
+      "emptyLabel",
+      "variant",
+      "listClassName",
+      "columnClassName",
+      "className"
+    ],
+    "variants": [
+      "variant: \"board\" | \"list\""
+    ],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 1,
+    "usedBy": [
+      "packages/ui/src/components/patterns/accessible-board.spec.tsx"
+    ]
+  },
+  {
+    "name": "attachment-list",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/attachment-list.tsx",
+    "exports": [
+      "AttachmentList"
+    ],
+    "props": [
+      "attachments",
+      "onDownload",
+      "onDelete",
+      "canDelete",
+      "emptyLabel",
+      "className"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 4,
+    "usedBy": [
+      "apps/portal/src/components/crm/crm-attachments.tsx",
+      "apps/portal/src/components/projects/project-attachments.tsx",
+      "apps/portal/src/components/tasks/task-attachments.tsx",
+      "packages/ui/src/components/patterns/attachment-list.spec.tsx"
+    ]
+  },
+  {
+    "name": "bulk-action-bar",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/bulk-action-bar.tsx",
+    "exports": [
+      "BulkActionBar"
+    ],
+    "props": [
+      "selectedCount",
+      "actions",
+      "onClear",
+      "can",
+      "totalMatching",
+      "allMatchingSelected",
+      "onSelectAllMatching",
+      "className"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 3,
+    "usedBy": [
+      "apps/portal/src/components/crm/leads-bulk-table.tsx",
+      "apps/portal/src/components/tasks/backlog-bulk-list.tsx",
+      "packages/ui/src/components/patterns/bulk-action-bar.spec.tsx"
+    ]
+  },
+  {
+    "name": "combobox",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/combobox.tsx",
+    "exports": [
+      "Combobox"
+    ],
+    "props": [
+      "options",
+      "value",
+      "onValueChange",
+      "placeholder",
+      "searchPlaceholder",
+      "emptyText",
+      "disabled",
+      "className",
+      "triggerClassName"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 1,
+    "usedBy": [
+      "packages/ui/src/components/patterns/combobox.stories.tsx"
+    ]
+  },
+  {
+    "name": "command-palette",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/command-palette.tsx",
+    "exports": [
+      "CommandPalette"
+    ],
+    "props": [
+      "open",
+      "onOpenChange",
+      "groups",
+      "placeholder",
+      "emptyText"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/layout.tsx",
+      "apps/admin/src/components/shell/command-palette.tsx",
+      "apps/portal/src/app/(portal)/layout.tsx",
+      "apps/portal/src/components/shell/command-palette.tsx",
+      "packages/ui/src/components/patterns/command-palette.stories.tsx"
+    ]
+  },
+  {
+    "name": "data-table",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/data-table.tsx",
+    "exports": [
+      "DataTable"
+    ],
+    "props": [
+      "columns",
+      "data",
+      "getRowId",
+      "loading",
+      "loadingRows",
+      "emptyState",
+      "emptyStateTitle",
+      "emptyStateDescription",
+      "onRowClick",
+      "caption",
+      "className",
+      "sortMode",
+      "sortState",
+      "onSortChange",
+      "density",
+      "selectable",
+      "selectedIds",
+      "onSelectionChange"
+    ],
+    "variants": [
+      "density: \"comfortable\" | \"compact\""
+    ],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 24,
+    "usedBy": [
+      "apps/admin/src/components/admin/api-key-table.tsx",
+      "apps/admin/src/components/admin/article-table.tsx",
+      "apps/admin/src/components/admin/audit-table.tsx",
+      "apps/admin/src/components/admin/bucket-table.tsx",
+      "apps/admin/src/components/admin/credit-note-table.tsx",
+      "apps/admin/src/components/admin/feature-flag-table.tsx",
+      "apps/admin/src/components/admin/invoice-table.tsx",
+      "apps/admin/src/components/admin/job-table.tsx",
+      "apps/admin/src/components/admin/license-table.tsx",
+      "apps/admin/src/components/admin/logs-table.tsx",
+      "apps/admin/src/components/admin/payment-table.tsx",
+      "apps/admin/src/components/admin/plan-table.tsx",
+      "apps/admin/src/components/admin/queues-panel.tsx",
+      "apps/admin/src/components/admin/release-table.tsx",
+      "apps/admin/src/components/admin/subscription-table.tsx",
+      "apps/admin/src/components/admin/tenant-table.tsx",
+      "apps/admin/src/components/admin/ticket-table.tsx",
+      "apps/portal/src/components/crm/company-table.tsx",
+      "apps/portal/src/components/crm/contact-table.tsx",
+      "apps/portal/src/components/crm/lead-table.tsx",
+      "apps/portal/src/components/employees/employee-table.tsx",
+      "apps/portal/src/components/sales/deals-table.tsx",
+      "packages/ui/src/components/patterns/data-table-selection.spec.tsx",
+      "packages/ui/src/components/patterns/data-table.spec.tsx"
+    ]
+  },
+  {
+    "name": "date-picker",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/date-picker.tsx",
+    "exports": [
+      "DatePicker",
+      "DateRangePicker"
+    ],
+    "props": [
+      "value",
+      "defaultValue",
+      "onValueChange",
+      "placeholder",
+      "disabled",
+      "dateFormat",
+      "className"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 1,
+    "usedBy": [
+      "packages/ui/src/components/patterns/date-picker.stories.tsx"
+    ]
+  },
+  {
+    "name": "density-toggle",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/density-toggle.tsx",
+    "exports": [
+      "DensityToggle"
+    ],
+    "props": [
+      "value",
+      "onChange",
+      "className"
+    ],
+    "variants": [],
+    "hasStory": false,
+    "hasSpec": true,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/admin/src/components/settings/density-setting.tsx",
+      "apps/admin/src/components/shared/filter-bar.tsx",
+      "apps/portal/src/components/crm/crm-toolbar.tsx",
+      "apps/portal/src/components/sales/sales-density-toggle.tsx",
+      "packages/ui/src/components/patterns/density-toggle.spec.tsx"
+    ]
+  },
+  {
+    "name": "diff-viewer",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/diff-viewer.tsx",
+    "exports": [
+      "DiffViewer"
+    ],
+    "props": [
+      "changes",
+      "emptyText",
+      "maxValueLength"
+    ],
+    "variants": [
+      "tone: \"before\" | \"after\""
+    ],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 2,
+    "usedBy": [
+      "apps/portal/src/components/shared/record-history.tsx",
+      "packages/ui/src/components/patterns/diff-viewer.spec.tsx"
+    ]
+  },
+  {
+    "name": "dynamic-field",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/dynamic-field.tsx",
+    "exports": [
+      "DynamicField",
+      "DynamicFieldSection"
+    ],
+    "props": [
+      "definition",
+      "value",
+      "onChange",
+      "error",
+      "disabled",
+      "bare"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/portal/src/components/crm/lead-create-dialog.tsx",
+      "apps/portal/src/components/crm/lead-custom-fields-card.tsx",
+      "apps/portal/src/components/tasks/task-custom-fields-card.tsx",
+      "packages/ui/src/components/patterns/dynamic-field.spec.tsx",
+      "packages/ui/src/components/patterns/dynamic-field.stories.tsx"
+    ]
+  },
+  {
+    "name": "empty-state",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/empty-state.tsx",
+    "exports": [
+      "EmptyState"
+    ],
+    "props": [
+      "variants",
+      "size",
+      "sm",
+      "default",
+      "lg",
+      "defaultVariants",
+      "size",
+      "variants",
+      "size",
+      "sm",
+      "default",
+      "lg",
+      "defaultVariants",
+      "size",
+      "variants",
+      "size",
+      "sm",
+      "default",
+      "lg",
+      "defaultVariants",
+      "size"
+    ],
+    "variants": [
+      "size: {",
+      "size: \"default\",",
+      "size: {",
+      "size: \"default\",",
+      "size: {",
+      "size: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 25,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/suspended/page.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/layout/empty-layout.tsx",
+      "apps/admin/src/components/layout/error-layout.tsx",
+      "apps/admin/src/components/shell/notification-bell.tsx",
+      "apps/customer/src/app/(app)/403/page.tsx",
+      "apps/customer/src/app/(app)/invoices/page.tsx",
+      "apps/customer/src/app/(app)/knowledge-base/page.tsx",
+      "apps/customer/src/app/(app)/projects/page.tsx",
+      "apps/customer/src/app/(app)/support/page.tsx",
+      "apps/customer/src/app/(app)/suspended/page.tsx",
+      "apps/customer/src/app/error.tsx",
+      "apps/customer/src/app/not-found.tsx",
+      "apps/customer/src/components/account/sessions-list.tsx",
+      "apps/portal/src/app/(portal)/suspended/page.tsx",
+      "apps/portal/src/components/actions/actions-inbox.tsx",
+      "apps/portal/src/components/help/support-tickets.tsx",
+      "apps/portal/src/components/layout/empty-layout.tsx",
+      "apps/portal/src/components/layout/error-layout.tsx",
+      "apps/portal/src/components/modules/module-placeholder.tsx",
+      "apps/portal/src/components/reports/dashboard-view.tsx",
+      "apps/portal/src/components/reports/dashboards-list.tsx",
+      "apps/portal/src/components/reports/reports-list.tsx",
+      "apps/portal/src/components/shell/notification-bell.tsx",
+      "packages/ui/src/components/patterns/empty-state.spec.tsx"
+    ]
+  },
+  {
+    "name": "file-upload",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/file-upload.tsx",
+    "exports": [
+      "FileUpload"
+    ],
+    "props": [
+      "onUpload",
+      "accept",
+      "maxSizeBytes",
+      "multiple",
+      "disabled",
+      "className"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 4,
+    "usedBy": [
+      "apps/portal/src/components/crm/crm-attachments.tsx",
+      "apps/portal/src/components/projects/project-attachments.tsx",
+      "apps/portal/src/components/tasks/task-attachments.tsx",
+      "packages/ui/src/components/patterns/file-upload.spec.tsx"
+    ]
+  },
+  {
+    "name": "filter-builder",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/filter-builder.tsx",
+    "exports": [
+      "FilterBuilder"
+    ],
+    "props": [
+      "fields",
+      "value",
+      "onChange",
+      "onApply",
+      "onClear"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/portal/src/components/crm/companies-advanced-filter.tsx",
+      "apps/portal/src/components/crm/contacts-advanced-filter.tsx",
+      "apps/portal/src/components/crm/leads-advanced-filter.tsx",
+      "packages/ui/src/components/patterns/filter-builder.spec.tsx",
+      "packages/ui/src/components/patterns/filter-builder.stories.tsx"
+    ]
+  },
+  {
+    "name": "flags-provider",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/flags-provider.tsx",
+    "exports": [
+      "FlagsProvider"
+    ],
+    "props": [
+      "flags",
+      "children"
+    ],
+    "variants": [],
+    "hasStory": false,
+    "hasSpec": true,
+    "usageCount": 2,
+    "usedBy": [
+      "apps/admin/src/components/providers/portal-providers.tsx",
+      "apps/portal/src/components/providers/portal-providers.tsx"
+    ]
+  },
+  {
+    "name": "grid",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/grid.tsx",
+    "exports": [
+      "Grid",
+      "GridItem"
+    ],
+    "props": [
+      "cols",
+      "gap"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 2,
+    "usedBy": [
+      "packages/ui/src/components/patterns/grid.stories.tsx",
+      "packages/ui/src/docs/colors.stories.tsx"
+    ]
+  },
+  {
+    "name": "import-wizard",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/import-wizard.tsx",
+    "exports": [
+      "ImportWizard"
+    ],
+    "props": [
+      "fields",
+      "onStage",
+      "onMap",
+      "onValidate",
+      "onCommit",
+      "errorsCsvHref",
+      "onDone"
+    ],
+    "variants": [
+      "tone: \"warn\" }) {"
+    ],
+    "hasStory": false,
+    "hasSpec": true,
+    "usageCount": 7,
+    "usedBy": [
+      "apps/portal/src/components/crm/company-import-button.tsx",
+      "apps/portal/src/components/crm/contact-import-button.tsx",
+      "apps/portal/src/components/crm/lead-import-button.tsx",
+      "apps/portal/src/components/employees/employee-import-button.tsx",
+      "apps/portal/src/components/projects/project-import-button.tsx",
+      "apps/portal/src/components/tasks/task-import-button.tsx",
+      "packages/ui/src/components/patterns/import-wizard.spec.tsx"
+    ]
+  },
+  {
+    "name": "kanban",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/kanban.tsx",
+    "exports": [
+      "KanbanBoard",
+      "KanbanColumn",
+      "KanbanCard"
+    ],
+    "props": [
+      "title",
+      "count",
+      "accentColor",
+      "footer"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 2,
+    "usedBy": [
+      "packages/ui/src/components/patterns/accessible-board.tsx",
+      "packages/ui/src/components/patterns/kanban.stories.tsx"
+    ]
+  },
+  {
+    "name": "list-pager",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/list-pager.tsx",
+    "exports": [
+      "TotalSummary",
+      "PageSizeSelect",
+      "JumpToPage",
+      "ListPager"
+    ],
+    "props": [
+      "page",
+      "pageSize",
+      "totalItems",
+      "noun",
+      "nounPlural",
+      "className"
+    ],
+    "variants": [
+      "size: number) => void",
+      "size: number) => void"
+    ],
+    "hasStory": false,
+    "hasSpec": true,
+    "usageCount": 3,
+    "usedBy": [
+      "apps/admin/src/components/shared/list-pagination.tsx",
+      "apps/portal/src/components/shared/list-pagination.tsx",
+      "packages/ui/src/components/patterns/list-pager.spec.tsx"
+    ]
+  },
+  {
+    "name": "locale-switcher",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/locale-switcher.tsx",
+    "exports": [
+      "LocaleSwitcherMenu",
+      "LocaleSwitcherItems"
+    ],
+    "props": [
+      "locales",
+      "value",
+      "onChange",
+      "label",
+      "disabled"
+    ],
+    "variants": [],
+    "hasStory": false,
+    "hasSpec": false,
+    "usageCount": 3,
+    "usedBy": [
+      "apps/admin/src/components/shell/user-menu.tsx",
+      "apps/customer/src/components/shell/user-menu.tsx",
+      "apps/portal/src/components/shell/user-menu.tsx"
+    ]
+  },
+  {
+    "name": "mention-input",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/mention-input.tsx",
+    "exports": [
+      "MentionInput"
+    ],
+    "props": [
+      "value",
+      "onValueChange",
+      "onMention",
+      "searchUsers"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 2,
+    "usedBy": [
+      "packages/ui/src/components/patterns/mention-input.spec.tsx",
+      "packages/ui/src/components/patterns/mention-input.stories.tsx"
+    ]
+  },
+  {
+    "name": "onboarding-checklist",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/onboarding-checklist.tsx",
+    "exports": [
+      "OnboardingChecklist"
+    ],
+    "props": [
+      "title",
+      "description",
+      "items",
+      "onDismiss",
+      "renderLink"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 1,
+    "usedBy": [
+      "apps/portal/src/components/dashboard/widgets/onboarding-widget.tsx"
+    ]
+  },
+  {
+    "name": "org-chart",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/org-chart.tsx",
+    "exports": [
+      "OrgChart",
+      "TreePicker"
+    ],
+    "props": [
+      "node",
+      "depth",
+      "expanded",
+      "onToggle",
+      "onSelect",
+      "selected"
+    ],
+    "variants": [],
+    "hasStory": false,
+    "hasSpec": true,
+    "usageCount": 1,
+    "usedBy": [
+      "apps/portal/src/app/(portal)/org-chart/page.tsx"
+    ]
+  },
+  {
+    "name": "page-container",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/page-container.tsx",
+    "exports": [
+      "PageContainer"
+    ],
+    "props": [
+      "variants",
+      "size",
+      "sm",
+      "default",
+      "lg",
+      "full",
+      "defaultVariants",
+      "size"
+    ],
+    "variants": [
+      "size: {",
+      "size: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 1,
+    "usedBy": [
+      "packages/ui/src/components/patterns/page-container.stories.tsx"
+    ]
+  },
+  {
+    "name": "page-header",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/page-header.tsx",
+    "exports": [
+      "PageHeader"
+    ],
+    "props": [
+      "title",
+      "description",
+      "breadcrumbs",
+      "actions",
+      "icon",
+      "badge"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 89,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/access-requests/page.tsx",
+      "apps/admin/src/app/(admin)/api-management/page.tsx",
+      "apps/admin/src/app/(admin)/app-insights/page.tsx",
+      "apps/admin/src/app/(admin)/audit-logs/page.tsx",
+      "apps/admin/src/app/(admin)/compliance/page.tsx",
+      "apps/admin/src/app/(admin)/credit-notes/page.tsx",
+      "apps/admin/src/app/(admin)/dashboard/page.tsx",
+      "apps/admin/src/app/(admin)/developer/page.tsx",
+      "apps/admin/src/app/(admin)/enterprise/page.tsx",
+      "apps/admin/src/app/(admin)/feature-flags/page.tsx",
+      "apps/admin/src/app/(admin)/invoices/page.tsx",
+      "apps/admin/src/app/(admin)/jobs/page.tsx",
+      "apps/admin/src/app/(admin)/knowledge-base/page.tsx",
+      "apps/admin/src/app/(admin)/licenses/page.tsx",
+      "apps/admin/src/app/(admin)/monitoring/page.tsx",
+      "apps/admin/src/app/(admin)/notification-templates/page.tsx",
+      "apps/admin/src/app/(admin)/notifications/page.tsx",
+      "apps/admin/src/app/(admin)/organizations/page.tsx",
+      "apps/admin/src/app/(admin)/payments/page.tsx",
+      "apps/admin/src/app/(admin)/permissions/page.tsx",
+      "apps/admin/src/app/(admin)/plans/page.tsx",
+      "apps/admin/src/app/(admin)/profile/page.tsx",
+      "apps/admin/src/app/(admin)/provisioning/page.tsx",
+      "apps/admin/src/app/(admin)/queues/page.tsx",
+      "apps/admin/src/app/(admin)/releases/page.tsx",
+      "apps/admin/src/app/(admin)/roles/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/roles/page.tsx",
+      "apps/admin/src/app/(admin)/security/page.tsx",
+      "apps/admin/src/app/(admin)/settings/page.tsx",
+      "apps/admin/src/app/(admin)/sso/page.tsx",
+      "apps/admin/src/app/(admin)/storage/page.tsx",
+      "apps/admin/src/app/(admin)/subscriptions/page.tsx",
+      "apps/admin/src/app/(admin)/support/page.tsx",
+      "apps/admin/src/app/(admin)/system-health/page.tsx",
+      "apps/admin/src/app/(admin)/system-logs/page.tsx",
+      "apps/admin/src/app/(admin)/tenants/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/tenants/page.tsx",
+      "apps/admin/src/app/(admin)/user-access/page.tsx",
+      "apps/admin/src/app/(admin)/workflows/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/workflows/page.tsx"
+    ]
+  },
+  {
+    "name": "permission-gate",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/permission-gate.tsx",
+    "exports": [
+      "PermissionGate"
+    ],
+    "props": [
+      "children",
+      "permission",
+      "allOf",
+      "anyOf",
+      "roles",
+      "fallback"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 2,
+    "usedBy": [
+      "apps/admin/src/components/guards/rbac-guard.tsx",
+      "apps/portal/src/components/guards/rbac-guard.tsx"
+    ]
+  },
+  {
+    "name": "rich-text-editor",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/rich-text-editor.tsx",
+    "exports": [
+      "RichTextEditor",
+      "RichTextRenderer"
+    ],
+    "props": [
+      "value",
+      "onChange",
+      "searchUsers",
+      "placeholder",
+      "maxLength",
+      "disabled",
+      "className"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/customer/src/components/support/ticket-thread.tsx",
+      "apps/portal/src/components/help/ticket-thread.tsx",
+      "apps/portal/src/components/tasks/task-comments.tsx",
+      "packages/ui/src/components/patterns/rich-text-editor.spec.tsx",
+      "packages/ui/src/components/patterns/rich-text-editor.stories.tsx"
+    ]
+  },
+  {
+    "name": "saved-view-switcher",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/saved-view-switcher.tsx",
+    "exports": [
+      "SavedViewSwitcher"
+    ],
+    "props": [
+      "views",
+      "activeId",
+      "onApply",
+      "onSaveCurrent",
+      "onDelete",
+      "canShare"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 7,
+    "usedBy": [
+      "apps/portal/src/components/crm/companies-saved-views.tsx",
+      "apps/portal/src/components/crm/contacts-saved-views.tsx",
+      "apps/portal/src/components/crm/leads-saved-views.tsx",
+      "apps/portal/src/components/employees/employees-saved-views.tsx",
+      "apps/portal/src/components/projects/projects-saved-views.tsx",
+      "apps/portal/src/components/tasks/tasks-saved-views.tsx",
+      "packages/ui/src/components/patterns/saved-view-switcher.spec.tsx"
+    ]
+  },
+  {
+    "name": "section",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/section.tsx",
+    "exports": [
+      "Section",
+      "SectionHeader"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 4,
+    "usedBy": [
+      "apps/portal/src/components/employees/filters-panel.tsx",
+      "apps/portal/src/components/sales/deal-governance.tsx",
+      "packages/ui/src/components/patterns/section.stories.tsx",
+      "packages/ui/src/docs/typography.stories.tsx"
+    ]
+  },
+  {
+    "name": "segmented-tabs",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/segmented-tabs.tsx",
+    "exports": [
+      "SegmentedTabs",
+      "SegmentedTabsClient"
+    ],
+    "props": [
+      "items",
+      "activeKey",
+      "className",
+      "as"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 6,
+    "usedBy": [
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/portal/src/app/(portal)/sales/page.tsx",
+      "apps/portal/src/components/calendar/timesheet-calendar.tsx",
+      "apps/portal/src/components/employees/employee-detail-tabs.tsx",
+      "apps/portal/src/components/projects/projects-toolbar-row.tsx",
+      "packages/ui/src/components/patterns/segmented-tabs.stories.tsx"
+    ]
+  },
+  {
+    "name": "session-expiry-watcher",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/session-expiry-watcher.tsx",
+    "exports": [
+      "SessionExpiryWatcher"
+    ],
+    "props": [
+      "idleTimeoutSeconds",
+      "warningSeconds",
+      "onHeartbeat",
+      "onExpire",
+      "heartbeatIntervalMs"
+    ],
+    "variants": [],
+    "hasStory": false,
+    "hasSpec": false,
+    "usageCount": 3,
+    "usedBy": [
+      "apps/admin/src/components/providers/session-expiry.tsx",
+      "apps/customer/src/components/providers/session-expiry.tsx",
+      "apps/portal/src/components/providers/session-expiry.tsx"
+    ]
+  },
+  {
+    "name": "timeline",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/timeline.tsx",
+    "exports": [
+      "Timeline",
+      "TimelineItem",
+      "TimelineMarker",
+      "TimelineDot",
+      "TimelineConnector",
+      "TimelineContent",
+      "TimelineTime"
+    ],
+    "props": [
+      "variants",
+      "variant",
+      "default",
+      "success",
+      "warning",
+      "destructive",
+      "info",
+      "defaultVariants",
+      "variant"
+    ],
+    "variants": [
+      "variant: {",
+      "variant: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 9,
+    "usedBy": [
+      "apps/portal/src/components/crm/crm-timeline.tsx",
+      "apps/portal/src/components/employees/employee-timeline.tsx",
+      "apps/portal/src/components/engagement/engagement-history.tsx",
+      "apps/portal/src/components/engagement/engagement-timeline.tsx",
+      "apps/portal/src/components/help/release-notes.tsx",
+      "apps/portal/src/components/projects/project-timeline.tsx",
+      "apps/portal/src/components/requests/request-history.tsx",
+      "apps/portal/src/components/sales/deal-timeline.tsx",
+      "packages/ui/src/components/patterns/timeline.stories.tsx"
+    ]
+  },
+  {
+    "name": "underline-tabs",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/underline-tabs.tsx",
+    "exports": [
+      "UnderlineTabs"
+    ],
+    "props": [
+      "items",
+      "activeKey",
+      "className",
+      "as"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 3,
+    "usedBy": [
+      "apps/portal/src/app/(portal)/reportees/approvals/page.tsx",
+      "apps/portal/src/app/(portal)/timesheets/page.tsx",
+      "apps/portal/src/components/projects/projects-tabs.tsx"
+    ]
+  },
+  {
+    "name": "user-avatar-picker",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/user-avatar-picker.tsx",
+    "exports": [
+      "UserAvatarPicker"
+    ],
+    "props": [
+      "options",
+      "placeholder",
+      "searchPlaceholder",
+      "emptyText",
+      "disabled",
+      "className"
+    ],
+    "variants": [
+      "size: string }) {"
+    ],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 2,
+    "usedBy": [
+      "packages/ui/src/components/patterns/user-avatar-picker.spec.tsx",
+      "packages/ui/src/components/patterns/user-avatar-picker.stories.tsx"
+    ]
+  },
+  {
+    "name": "virtual-list",
+    "layer": "pattern",
+    "file": "packages/ui/src/components/patterns/virtual-list.tsx",
+    "exports": [
+      "VirtualList"
+    ],
+    "props": [
+      "items",
+      "rowHeight",
+      "height",
+      "renderRow",
+      "overscan",
+      "className",
+      "getKey"
+    ],
+    "variants": [],
+    "hasStory": false,
+    "hasSpec": true,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/admin/src/components/admin/audit-log-feed.tsx",
+      "apps/portal/src/components/employees/employee-table.tsx",
+      "apps/portal/src/components/notifications/notification-center.tsx",
+      "apps/portal/src/components/notifications/notification-row.tsx",
+      "packages/ui/src/components/patterns/virtual-list.spec.tsx"
+    ]
+  },
+  {
+    "name": "accordion",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/accordion.tsx",
+    "exports": [
+      "Accordion",
+      "AccordionItem",
+      "AccordionTrigger",
+      "AccordionContent"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 2,
+    "usedBy": [
+      "apps/portal/src/components/help/faq-section.tsx",
+      "packages/ui/src/components/ui/accordion.stories.tsx"
+    ]
+  },
+  {
+    "name": "alert",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/alert.tsx",
+    "exports": [
+      "Alert",
+      "AlertTitle",
+      "AlertDescription"
+    ],
+    "props": [
+      "variants",
+      "variant",
+      "default",
+      "destructive",
+      "success",
+      "warning",
+      "info",
+      "defaultVariants",
+      "variant"
+    ],
+    "variants": [
+      "variant: {",
+      "variant: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 55,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/api-management/page.tsx",
+      "apps/admin/src/app/(admin)/audit-logs/page.tsx",
+      "apps/admin/src/app/(admin)/compliance/page.tsx",
+      "apps/admin/src/app/(admin)/credit-notes/page.tsx",
+      "apps/admin/src/app/(admin)/developer/page.tsx",
+      "apps/admin/src/app/(admin)/enterprise/page.tsx",
+      "apps/admin/src/app/(admin)/feature-flags/page.tsx",
+      "apps/admin/src/app/(admin)/invoices/page.tsx",
+      "apps/admin/src/app/(admin)/jobs/page.tsx",
+      "apps/admin/src/app/(admin)/knowledge-base/page.tsx",
+      "apps/admin/src/app/(admin)/licenses/page.tsx",
+      "apps/admin/src/app/(admin)/payments/page.tsx",
+      "apps/admin/src/app/(admin)/plans/page.tsx",
+      "apps/admin/src/app/(admin)/provisioning/page.tsx",
+      "apps/admin/src/app/(admin)/releases/page.tsx",
+      "apps/admin/src/app/(admin)/storage/page.tsx",
+      "apps/admin/src/app/(admin)/subscriptions/page.tsx",
+      "apps/admin/src/app/(admin)/support/page.tsx",
+      "apps/admin/src/app/(admin)/tenants/page.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/auth/login-form.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx",
+      "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+      "apps/admin/src/components/white-label/brand-assets.tsx",
+      "apps/admin/src/components/white-label/domain-management.tsx",
+      "apps/customer/src/app/(app)/invoices/[id]/page.tsx",
+      "apps/customer/src/components/auth/forgot-password-form.tsx",
+      "apps/customer/src/components/auth/login-form.tsx",
+      "apps/customer/src/components/auth/reset-password-form.tsx",
+      "apps/customer/src/components/shared/data-error.tsx",
+      "apps/customer/src/components/support/new-ticket-form.tsx",
+      "apps/portal/src/app/(portal)/activities/page.tsx",
+      "apps/portal/src/app/(portal)/attendance/page.tsx",
+      "apps/portal/src/app/(portal)/companies/page.tsx",
+      "apps/portal/src/app/(portal)/contacts/page.tsx",
+      "apps/portal/src/app/(portal)/employees/page.tsx",
+      "apps/portal/src/app/(portal)/internal-projects/page.tsx",
+      "apps/portal/src/app/(portal)/leads/page.tsx"
+    ]
+  },
+  {
+    "name": "avatar",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/avatar.tsx",
+    "exports": [
+      "Avatar",
+      "AvatarImage",
+      "AvatarFallback",
+      "AvatarGroup"
+    ],
+    "props": [
+      "max"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 29,
+    "usedBy": [
+      "apps/admin/src/components/shell/user-menu.tsx",
+      "apps/customer/src/app/(app)/projects/[id]/page.tsx",
+      "apps/customer/src/components/shell/user-menu.tsx",
+      "apps/customer/src/components/support/ticket-thread.tsx",
+      "apps/portal/src/app/(portal)/contacts/[id]/page.tsx",
+      "apps/portal/src/app/(portal)/profile/page.tsx",
+      "apps/portal/src/components/capacity/bench-list.tsx",
+      "apps/portal/src/components/capacity/resource-calendar.tsx",
+      "apps/portal/src/components/crm/company-contacts.tsx",
+      "apps/portal/src/components/crm/contact-card.tsx",
+      "apps/portal/src/components/crm/contact-table.tsx",
+      "apps/portal/src/components/employees/employee-card.tsx",
+      "apps/portal/src/components/employees/employee-detail-tabs.tsx",
+      "apps/portal/src/components/employees/employee-feedback.tsx",
+      "apps/portal/src/components/employees/employee-table.tsx",
+      "apps/portal/src/components/employees/engagement-card.tsx",
+      "apps/portal/src/components/engagement/engagement-list.tsx",
+      "apps/portal/src/components/help/ticket-thread.tsx",
+      "apps/portal/src/components/projects/opportunity-card.tsx",
+      "apps/portal/src/components/projects/resource-engagement.tsx",
+      "apps/portal/src/components/reportees/reportees-table.tsx",
+      "apps/portal/src/components/sales/deal-opportunity-card.tsx",
+      "apps/portal/src/components/sales/member-engagements.tsx",
+      "apps/portal/src/components/shell/user-menu.tsx",
+      "apps/portal/src/components/tasks/task-card.tsx",
+      "apps/portal/src/components/tasks/task-comments.tsx",
+      "apps/portal/src/components/wbs/resource-list.tsx",
+      "packages/ui/src/components/patterns/user-avatar-picker.tsx",
+      "packages/ui/src/components/ui/avatar.stories.tsx"
+    ]
+  },
+  {
+    "name": "badge",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/badge.tsx",
+    "exports": [
+      "Badge"
+    ],
+    "props": [
+      "variants",
+      "variant",
+      "default",
+      "secondary",
+      "destructive",
+      "outline",
+      "success",
+      "warning",
+      "info",
+      "defaultVariants",
+      "variant",
+      "asChild"
+    ],
+    "variants": [
+      "variant: {",
+      "variant: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 124,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/enterprise/page.tsx",
+      "apps/admin/src/app/(admin)/permissions/page.tsx",
+      "apps/admin/src/app/(admin)/profile/page.tsx",
+      "apps/admin/src/app/(admin)/provisioning/page.tsx",
+      "apps/admin/src/app/(admin)/roles/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/roles/page.tsx",
+      "apps/admin/src/app/(admin)/workflows/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/workflows/page.tsx",
+      "apps/admin/src/components/access-requests/access-requests-inbox.tsx",
+      "apps/admin/src/components/account/mfa-section.tsx",
+      "apps/admin/src/components/account/sessions-list.tsx",
+      "apps/admin/src/components/admin/api-key-table.tsx",
+      "apps/admin/src/components/admin/article-table.tsx",
+      "apps/admin/src/components/admin/audit-outcome-badge.tsx",
+      "apps/admin/src/components/admin/bucket-table.tsx",
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/admin/src/components/admin/deploy-profile-badge.tsx",
+      "apps/admin/src/components/admin/health-status-badge.tsx",
+      "apps/admin/src/components/admin/license-table.tsx",
+      "apps/admin/src/components/admin/log-level-badge.tsx",
+      "apps/admin/src/components/admin/plan-table.tsx",
+      "apps/admin/src/components/admin/release-table.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/status-pill.tsx",
+      "apps/admin/src/components/admin/template-list.tsx",
+      "apps/admin/src/components/admin/tenant-status-badge.tsx",
+      "apps/admin/src/components/admin/ticket-table.tsx",
+      "apps/admin/src/components/developer/api-explorer.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/developer/oauth-clients.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/localization/translation-editor.tsx",
+      "apps/admin/src/components/notifications/notification-row.tsx",
+      "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/shell/nav-link.tsx",
+      "apps/admin/src/components/shell/notification-bell.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx"
+    ]
+  },
+  {
+    "name": "breadcrumb",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/breadcrumb.tsx",
+    "exports": [
+      "Breadcrumb",
+      "BreadcrumbList",
+      "BreadcrumbItem",
+      "BreadcrumbLink",
+      "BreadcrumbPage",
+      "BreadcrumbSeparator",
+      "BreadcrumbEllipsis"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 3,
+    "usedBy": [
+      "apps/admin/src/components/shell/breadcrumbs.tsx",
+      "packages/ui/src/components/patterns/page-header.tsx",
+      "packages/ui/src/components/ui/breadcrumb.stories.tsx"
+    ]
+  },
+  {
+    "name": "button",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/button.tsx",
+    "exports": [
+      "Button"
+    ],
+    "props": [
+      "variants",
+      "variant",
+      "default",
+      "destructive",
+      "outline",
+      "secondary",
+      "ghost",
+      "link",
+      "success",
+      "size",
+      "sm",
+      "default",
+      "lg",
+      "icon",
+      "defaultVariants",
+      "variant",
+      "size",
+      "asChild",
+      "loading"
+    ],
+    "variants": [
+      "variant: {",
+      "size: {",
+      "variant: \"default\",",
+      "size: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 245,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/403/page.tsx",
+      "apps/admin/src/app/(admin)/api-management/page.tsx",
+      "apps/admin/src/app/(admin)/app-insights/page.tsx",
+      "apps/admin/src/app/(admin)/audit-logs/page.tsx",
+      "apps/admin/src/app/(admin)/credit-notes/page.tsx",
+      "apps/admin/src/app/(admin)/feature-flags/page.tsx",
+      "apps/admin/src/app/(admin)/invoices/page.tsx",
+      "apps/admin/src/app/(admin)/jobs/page.tsx",
+      "apps/admin/src/app/(admin)/knowledge-base/page.tsx",
+      "apps/admin/src/app/(admin)/licenses/page.tsx",
+      "apps/admin/src/app/(admin)/payments/page.tsx",
+      "apps/admin/src/app/(admin)/plans/page.tsx",
+      "apps/admin/src/app/(admin)/releases/page.tsx",
+      "apps/admin/src/app/(admin)/roles/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/storage/page.tsx",
+      "apps/admin/src/app/(admin)/subscriptions/page.tsx",
+      "apps/admin/src/app/(admin)/support/page.tsx",
+      "apps/admin/src/app/(admin)/suspended/page.tsx",
+      "apps/admin/src/app/(admin)/tenants/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/tenants/page.tsx",
+      "apps/admin/src/app/(admin)/workflows/[id]/page.tsx",
+      "apps/admin/src/app/not-found.tsx",
+      "apps/admin/src/components/access-requests/access-requests-inbox.tsx",
+      "apps/admin/src/components/access-requests/create-access-request-dialog.tsx",
+      "apps/admin/src/components/account/mfa-section.tsx",
+      "apps/admin/src/components/account/security-section.tsx",
+      "apps/admin/src/components/account/sessions-list.tsx",
+      "apps/admin/src/components/admin/audit-log-feed.tsx",
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/admin/src/components/admin/impersonate-button.tsx",
+      "apps/admin/src/components/admin/invoice-actions.tsx",
+      "apps/admin/src/components/admin/payment-refund-action.tsx",
+      "apps/admin/src/components/admin/queues-panel.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/tenant-lifecycle-actions.tsx",
+      "apps/admin/src/components/auth/login-form.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/developer/oauth-clients.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx"
+    ]
+  },
+  {
+    "name": "calendar",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/calendar.tsx",
+    "exports": [
+      "Calendar"
+    ],
+    "props": [],
+    "variants": [
+      "variant: \"outline\", size: \"icon\" }),",
+      "variant: \"outline\", size: \"icon\" }),",
+      "variant: \"ghost\", size: \"icon\" }),"
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 6,
+    "usedBy": [
+      "apps/portal/src/app/(portal)/capacity/page.tsx",
+      "apps/portal/src/components/dashboard/widgets/calendar-widget.tsx",
+      "apps/portal/src/components/reports/report-detail.tsx",
+      "packages/ui/src/components/patterns/date-picker.tsx",
+      "packages/ui/src/components/ui/calendar.stories.tsx",
+      "packages/ui/src/components/ui/command.stories.tsx"
+    ]
+  },
+  {
+    "name": "card",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/card.tsx",
+    "exports": [
+      "Card",
+      "CardHeader",
+      "CardTitle",
+      "CardDescription",
+      "CardAction",
+      "CardContent",
+      "CardFooter"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 95,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/app-insights/page.tsx",
+      "apps/admin/src/app/(admin)/enterprise/page.tsx",
+      "apps/admin/src/app/(admin)/monitoring/page.tsx",
+      "apps/admin/src/app/(admin)/organizations/page.tsx",
+      "apps/admin/src/app/(admin)/permissions/page.tsx",
+      "apps/admin/src/app/(admin)/profile/page.tsx",
+      "apps/admin/src/app/(admin)/provisioning/page.tsx",
+      "apps/admin/src/app/(admin)/roles/page.tsx",
+      "apps/admin/src/app/(admin)/security/page.tsx",
+      "apps/admin/src/app/(admin)/settings/page.tsx",
+      "apps/admin/src/app/(admin)/tenants/[id]/page.tsx",
+      "apps/admin/src/app/(admin)/workflows/page.tsx",
+      "apps/admin/src/app/login/page.tsx",
+      "apps/admin/src/components/access-requests/access-requests-inbox.tsx",
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/admin/src/components/admin/queues-panel.tsx",
+      "apps/admin/src/components/admin/service-health-grid.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/stat-tile.tsx",
+      "apps/admin/src/components/admin/template-list.tsx",
+      "apps/admin/src/components/dashboard/widget-card.tsx",
+      "apps/admin/src/components/dashboard/widget-skeleton.tsx",
+      "apps/admin/src/components/developer/developer-console.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/localization/regional-formats.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/shared/module-stub.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx",
+      "apps/admin/src/components/user-access/user-lookup-form.tsx",
+      "apps/admin/src/components/white-label/brand-assets.tsx",
+      "apps/admin/src/components/white-label/domain-management.tsx",
+      "apps/admin/src/components/white-label/email-branding.tsx",
+      "apps/admin/src/components/white-label/theme-builder.tsx",
+      "apps/admin/src/components/white-label/white-label-dashboard.tsx",
+      "apps/admin/src/components/workflows/workflow-detail.tsx",
+      "apps/customer/src/app/(app)/dashboard/page.tsx",
+      "apps/customer/src/app/(app)/invoices/[id]/page.tsx",
+      "apps/customer/src/app/(app)/invoices/page.tsx"
+    ]
+  },
+  {
+    "name": "chart",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/chart.tsx",
+    "exports": [
+      "ChartContainer",
+      "ChartTooltip",
+      "ChartTooltipContent",
+      "ChartLegend",
+      "ChartLegendContent",
+      "ChartStyle"
+    ],
+    "props": [
+      "config"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 4,
+    "usedBy": [
+      "apps/portal/src/components/dashboard/widgets/activity-chart-client.tsx",
+      "apps/portal/src/components/sales/revenue-chart.tsx",
+      "apps/portal/src/components/sales/sales-forecast.tsx",
+      "packages/ui/src/components/ui/chart.stories.tsx"
+    ]
+  },
+  {
+    "name": "checkbox",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/checkbox.tsx",
+    "exports": [
+      "Checkbox"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 14,
+    "usedBy": [
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/portal/src/components/employees/filters-panel.tsx",
+      "apps/portal/src/components/help/ticket-thread.tsx",
+      "apps/portal/src/components/settings/field-manager.tsx",
+      "apps/portal/src/components/settings/security-policy-editor.tsx",
+      "apps/portal/src/components/settings/team-settings.tsx",
+      "apps/portal/src/components/tasks/backlog-bulk-list.tsx",
+      "apps/portal/src/components/tasks/task-checklist.tsx",
+      "apps/portal/src/components/tasks/task-filter-bar.tsx",
+      "packages/ui/src/components/patterns/data-table.tsx",
+      "packages/ui/src/components/patterns/dynamic-field.tsx",
+      "packages/ui/src/components/patterns/onboarding-checklist.tsx",
+      "packages/ui/src/components/patterns/saved-view-switcher.tsx",
+      "packages/ui/src/components/ui/checkbox.stories.tsx"
+    ]
+  },
+  {
+    "name": "chip",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/chip.tsx",
+    "exports": [
+      "Chip"
+    ],
+    "props": [
+      "variants",
+      "variant",
+      "default",
+      "secondary",
+      "destructive",
+      "outline",
+      "success",
+      "warning",
+      "info",
+      "defaultVariants",
+      "variant",
+      "removable",
+      "onRemove"
+    ],
+    "variants": [
+      "variant: {",
+      "variant: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 1,
+    "usedBy": [
+      "packages/ui/src/components/ui/chip.stories.tsx"
+    ]
+  },
+  {
+    "name": "command",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/command.tsx",
+    "exports": [
+      "Command",
+      "CommandDialog",
+      "CommandInput",
+      "CommandList",
+      "CommandEmpty",
+      "CommandGroup",
+      "CommandItem",
+      "CommandShortcut",
+      "CommandSeparator"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/portal/src/components/search/command-results.tsx",
+      "packages/ui/src/components/patterns/combobox.tsx",
+      "packages/ui/src/components/patterns/command-palette.tsx",
+      "packages/ui/src/components/patterns/user-avatar-picker.tsx",
+      "packages/ui/src/components/ui/command.stories.tsx"
+    ]
+  },
+  {
+    "name": "dialog",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/dialog.tsx",
+    "exports": [
+      "Dialog",
+      "DialogTrigger",
+      "DialogPortal",
+      "DialogClose",
+      "DialogOverlay",
+      "DialogContent",
+      "DialogHeader",
+      "DialogFooter",
+      "DialogTitle",
+      "DialogDescription"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": true,
+    "usageCount": 49,
+    "usedBy": [
+      "apps/admin/src/components/access-requests/create-access-request-dialog.tsx",
+      "apps/admin/src/components/admin/invoice-actions.tsx",
+      "apps/admin/src/components/admin/payment-refund-action.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/tenant-lifecycle-actions.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/developer/oauth-clients.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/localization/translation-editor.tsx",
+      "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+      "apps/admin/src/components/roles/create-role-dialog.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx",
+      "apps/admin/src/components/white-label/deployment-wizard.tsx",
+      "apps/admin/src/components/workflows/create-workflow-dialog.tsx",
+      "apps/portal/src/components/crm/activity-create-dialog.tsx",
+      "apps/portal/src/components/crm/company-create-dialog.tsx",
+      "apps/portal/src/components/crm/company-import-button.tsx",
+      "apps/portal/src/components/crm/contact-create-dialog.tsx",
+      "apps/portal/src/components/crm/contact-import-button.tsx",
+      "apps/portal/src/components/crm/lead-create-dialog.tsx",
+      "apps/portal/src/components/crm/lead-import-button.tsx",
+      "apps/portal/src/components/crm/leads-bulk-table.tsx",
+      "apps/portal/src/components/employees/employee-import-button.tsx",
+      "apps/portal/src/components/help/support-tickets.tsx",
+      "apps/portal/src/components/projects/project-import-button.tsx",
+      "apps/portal/src/components/projects/project-kanban.tsx",
+      "apps/portal/src/components/reports/dashboard-view.tsx",
+      "apps/portal/src/components/reports/dashboards-list.tsx",
+      "apps/portal/src/components/reports/report-detail.tsx",
+      "apps/portal/src/components/reports/reports-list.tsx",
+      "apps/portal/src/components/sales/member-engagements.tsx",
+      "apps/portal/src/components/sales/my-task-panel.tsx",
+      "apps/portal/src/components/settings/api-keys.tsx",
+      "apps/portal/src/components/settings/field-manager.tsx",
+      "apps/portal/src/components/settings/team-settings.tsx",
+      "apps/portal/src/components/shared/record-history.tsx",
+      "apps/portal/src/components/talentory/claims-list.tsx"
+    ]
+  },
+  {
+    "name": "dropdown-menu",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/dropdown-menu.tsx",
+    "exports": [
+      "DropdownMenu",
+      "DropdownMenuTrigger",
+      "DropdownMenuContent",
+      "DropdownMenuGroup",
+      "DropdownMenuItem",
+      "DropdownMenuCheckboxItem",
+      "DropdownMenuRadioGroup",
+      "DropdownMenuRadioItem",
+      "DropdownMenuLabel",
+      "DropdownMenuSeparator",
+      "DropdownMenuShortcut",
+      "DropdownMenuSub",
+      "DropdownMenuSubTrigger",
+      "DropdownMenuSubContent",
+      "DropdownMenuPortal"
+    ],
+    "props": [],
+    "variants": [
+      "variant: \"default\" | \"destructive\""
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 13,
+    "usedBy": [
+      "apps/admin/src/components/admin/invoice-actions.tsx",
+      "apps/admin/src/components/shell/switcher-base.tsx",
+      "apps/admin/src/components/shell/theme-switcher.tsx",
+      "apps/admin/src/components/shell/user-menu.tsx",
+      "apps/customer/src/components/shell/sign-out-button.tsx",
+      "apps/customer/src/components/shell/user-menu.tsx",
+      "apps/portal/src/components/shell/switcher-base.tsx",
+      "apps/portal/src/components/shell/theme-switcher.tsx",
+      "apps/portal/src/components/shell/user-menu.tsx",
+      "packages/ui/src/components/patterns/accessible-board.tsx",
+      "packages/ui/src/components/patterns/locale-switcher.tsx",
+      "packages/ui/src/components/patterns/saved-view-switcher.tsx",
+      "packages/ui/src/components/ui/dropdown-menu.stories.tsx"
+    ]
+  },
+  {
+    "name": "input",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/input.tsx",
+    "exports": [
+      "Input"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 79,
+    "usedBy": [
+      "apps/admin/src/components/access-requests/access-requests-inbox.tsx",
+      "apps/admin/src/components/access-requests/create-access-request-dialog.tsx",
+      "apps/admin/src/components/account/mfa-section.tsx",
+      "apps/admin/src/components/account/security-section.tsx",
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/auth/login-form.tsx",
+      "apps/admin/src/components/developer/api-explorer.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/developer/oauth-clients.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/localization/translation-editor.tsx",
+      "apps/admin/src/components/notifications/notification-center.tsx",
+      "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+      "apps/admin/src/components/roles/create-role-dialog.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/shared/filter-bar.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx",
+      "apps/admin/src/components/user-access/user-lookup-form.tsx",
+      "apps/admin/src/components/white-label/brand-assets.tsx",
+      "apps/admin/src/components/white-label/color-field.tsx",
+      "apps/admin/src/components/white-label/domain-management.tsx",
+      "apps/admin/src/components/white-label/email-branding.tsx",
+      "apps/admin/src/components/workflows/create-workflow-dialog.tsx",
+      "apps/admin/src/components/workflows/workflow-detail.tsx",
+      "apps/customer/src/components/account/mfa-section.tsx",
+      "apps/customer/src/components/account/security-section.tsx",
+      "apps/customer/src/components/auth/forgot-password-form.tsx",
+      "apps/customer/src/components/auth/login-form.tsx",
+      "apps/customer/src/components/auth/reset-password-form.tsx",
+      "apps/customer/src/components/shared/list-toolbar.tsx",
+      "apps/customer/src/components/support/new-ticket-form.tsx",
+      "apps/portal/src/components/auth/accept-invitation-form.tsx",
+      "apps/portal/src/components/auth/forgot-password-form.tsx",
+      "apps/portal/src/components/auth/login-form.tsx",
+      "apps/portal/src/components/auth/reset-password-form.tsx",
+      "apps/portal/src/components/crm/activity-create-dialog.tsx",
+      "apps/portal/src/components/crm/company-create-dialog.tsx"
+    ]
+  },
+  {
+    "name": "label",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/label.tsx",
+    "exports": [
+      "Label"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 72,
+    "usedBy": [
+      "apps/admin/src/components/access-requests/access-requests-inbox.tsx",
+      "apps/admin/src/components/access-requests/create-access-request-dialog.tsx",
+      "apps/admin/src/components/account/mfa-section.tsx",
+      "apps/admin/src/components/account/security-section.tsx",
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/admin/src/components/admin/payment-refund-action.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/tenant-lifecycle-actions.tsx",
+      "apps/admin/src/components/auth/login-form.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/developer/oauth-clients.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/localization/regional-formats.tsx",
+      "apps/admin/src/components/localization/translation-editor.tsx",
+      "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+      "apps/admin/src/components/roles/create-role-dialog.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx",
+      "apps/admin/src/components/user-access/user-lookup-form.tsx",
+      "apps/admin/src/components/white-label/brand-assets.tsx",
+      "apps/admin/src/components/white-label/color-field.tsx",
+      "apps/admin/src/components/white-label/email-branding.tsx",
+      "apps/admin/src/components/white-label/theme-builder.tsx",
+      "apps/admin/src/components/workflows/create-workflow-dialog.tsx",
+      "apps/admin/src/components/workflows/workflow-detail.tsx",
+      "apps/customer/src/components/account/mfa-section.tsx",
+      "apps/customer/src/components/account/security-section.tsx",
+      "apps/customer/src/components/auth/forgot-password-form.tsx",
+      "apps/customer/src/components/auth/login-form.tsx",
+      "apps/customer/src/components/auth/reset-password-form.tsx",
+      "apps/customer/src/components/support/new-ticket-form.tsx",
+      "apps/portal/src/components/auth/accept-invitation-form.tsx",
+      "apps/portal/src/components/auth/forgot-password-form.tsx",
+      "apps/portal/src/components/auth/login-form.tsx",
+      "apps/portal/src/components/auth/reset-password-form.tsx",
+      "apps/portal/src/components/crm/activity-create-dialog.tsx",
+      "apps/portal/src/components/crm/company-create-dialog.tsx",
+      "apps/portal/src/components/crm/contact-create-dialog.tsx",
+      "apps/portal/src/components/crm/lead-create-dialog.tsx"
+    ]
+  },
+  {
+    "name": "popover",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/popover.tsx",
+    "exports": [
+      "Popover",
+      "PopoverTrigger",
+      "PopoverContent",
+      "PopoverAnchor"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 15,
+    "usedBy": [
+      "apps/admin/src/components/shell/notification-bell.tsx",
+      "apps/portal/src/components/crm/companies-advanced-filter.tsx",
+      "apps/portal/src/components/crm/contacts-advanced-filter.tsx",
+      "apps/portal/src/components/crm/leads-advanced-filter.tsx",
+      "apps/portal/src/components/crm/leads-custom-field-filter.tsx",
+      "apps/portal/src/components/projects/sort-popover.tsx",
+      "apps/portal/src/components/sales/views-popover.tsx",
+      "apps/portal/src/components/shell/favorites-rail-button.tsx",
+      "apps/portal/src/components/shell/more-modules.tsx",
+      "apps/portal/src/components/shell/notification-bell.tsx",
+      "apps/portal/src/components/tasks/task-filter-bar.tsx",
+      "packages/ui/src/components/patterns/combobox.tsx",
+      "packages/ui/src/components/patterns/date-picker.tsx",
+      "packages/ui/src/components/patterns/user-avatar-picker.tsx",
+      "packages/ui/src/components/ui/popover.stories.tsx"
+    ]
+  },
+  {
+    "name": "radio-group",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/radio-group.tsx",
+    "exports": [
+      "RadioGroup",
+      "RadioGroupItem"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 1,
+    "usedBy": [
+      "packages/ui/src/components/ui/radio-group.stories.tsx"
+    ]
+  },
+  {
+    "name": "scroll-area",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/scroll-area.tsx",
+    "exports": [
+      "ScrollArea",
+      "ScrollBar"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 9,
+    "usedBy": [
+      "apps/admin/src/components/shell/mobile-nav.tsx",
+      "apps/admin/src/components/shell/notification-bell.tsx",
+      "apps/admin/src/components/shell/sidebar.tsx",
+      "apps/customer/src/components/shell/app-shell.tsx",
+      "apps/portal/src/components/shell/favorites-rail-button.tsx",
+      "apps/portal/src/components/shell/mobile-nav.tsx",
+      "apps/portal/src/components/shell/more-modules.tsx",
+      "apps/portal/src/components/shell/notification-bell.tsx",
+      "packages/ui/src/components/ui/scroll-area.stories.tsx"
+    ]
+  },
+  {
+    "name": "select",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/select.tsx",
+    "exports": [
+      "Select",
+      "SelectGroup",
+      "SelectValue",
+      "SelectTrigger",
+      "SelectContent",
+      "SelectLabel",
+      "SelectItem",
+      "SelectSeparator",
+      "SelectScrollUpButton",
+      "SelectScrollDownButton"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 38,
+    "usedBy": [
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/template-channel-filter.tsx",
+      "apps/admin/src/components/developer/api-keys-panel.tsx",
+      "apps/admin/src/components/integrations/integration-hub.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/localization/regional-formats.tsx",
+      "apps/admin/src/components/notifications/notification-center.tsx",
+      "apps/admin/src/components/shared/filter-bar.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx",
+      "apps/admin/src/components/white-label/theme-builder.tsx",
+      "apps/customer/src/components/shared/list-toolbar.tsx",
+      "apps/customer/src/components/support/new-ticket-form.tsx",
+      "apps/portal/src/components/capacity/capacity-toolbar.tsx",
+      "apps/portal/src/components/crm/activity-create-dialog.tsx",
+      "apps/portal/src/components/crm/company-create-dialog.tsx",
+      "apps/portal/src/components/crm/crm-toolbar.tsx",
+      "apps/portal/src/components/crm/lead-create-dialog.tsx",
+      "apps/portal/src/components/employees/employees-toolbar.tsx",
+      "apps/portal/src/components/notes/sticky-board.tsx",
+      "apps/portal/src/components/notes/sticky-note-card.tsx",
+      "apps/portal/src/components/notifications/notification-center.tsx",
+      "apps/portal/src/components/projects/projects-toolbar.tsx",
+      "apps/portal/src/components/reportees/skill-matrix.tsx",
+      "apps/portal/src/components/reports/dashboard-view.tsx",
+      "apps/portal/src/components/reports/report-detail.tsx",
+      "apps/portal/src/components/reports/reports-list.tsx",
+      "apps/portal/src/components/requests/request-project-form.tsx",
+      "apps/portal/src/components/settings/field-manager.tsx",
+      "apps/portal/src/components/settings/notification-preferences.tsx",
+      "apps/portal/src/components/settings/preferences.tsx",
+      "apps/portal/src/components/tasks/task-filter-bar.tsx",
+      "apps/portal/src/components/tasks/tasks-toolbar.tsx",
+      "apps/portal/src/components/timesheet/backdated-request.tsx",
+      "apps/portal/src/components/timesheet/week-editor.tsx",
+      "apps/portal/src/components/wbs/wbs-toolbar.tsx",
+      "packages/ui/src/components/patterns/list-pager.tsx",
+      "packages/ui/src/components/ui/select.stories.tsx"
+    ]
+  },
+  {
+    "name": "separator",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/separator.tsx",
+    "exports": [
+      "Separator"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 10,
+    "usedBy": [
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/shell/mobile-nav.tsx",
+      "apps/admin/src/components/shell/sidebar.tsx",
+      "apps/customer/src/app/(app)/dashboard/page.tsx",
+      "apps/customer/src/app/(app)/invoices/[id]/page.tsx",
+      "apps/customer/src/app/(app)/knowledge-base/[slug]/page.tsx",
+      "apps/portal/src/components/reports/report-detail.tsx",
+      "apps/portal/src/components/shell/mobile-nav.tsx",
+      "packages/ui/src/components/ui/separator.stories.tsx"
+    ]
+  },
+  {
+    "name": "sheet",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/sheet.tsx",
+    "exports": [
+      "Sheet",
+      "SheetTrigger",
+      "SheetClose",
+      "SheetContent",
+      "SheetHeader",
+      "SheetFooter",
+      "SheetTitle",
+      "SheetDescription"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 4,
+    "usedBy": [
+      "apps/admin/src/components/shell/mobile-nav.tsx",
+      "apps/customer/src/components/shell/app-shell.tsx",
+      "apps/portal/src/components/shell/mobile-nav.tsx",
+      "packages/ui/src/components/ui/sheet.stories.tsx"
+    ]
+  },
+  {
+    "name": "skeleton",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/skeleton.tsx",
+    "exports": [
+      "Skeleton"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 6,
+    "usedBy": [
+      "apps/admin/src/components/dashboard/widget-skeleton.tsx",
+      "apps/admin/src/components/layout/loading-layout.tsx",
+      "apps/portal/src/components/dashboard/widget-skeleton.tsx",
+      "apps/portal/src/components/layout/loading-layout.tsx",
+      "packages/ui/src/components/patterns/data-table.tsx",
+      "packages/ui/src/components/ui/skeleton.stories.tsx"
+    ]
+  },
+  {
+    "name": "slider",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/slider.tsx",
+    "exports": [
+      "Slider"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 2,
+    "usedBy": [
+      "apps/admin/src/components/white-label/theme-builder.tsx",
+      "packages/ui/src/components/ui/slider.stories.tsx"
+    ]
+  },
+  {
+    "name": "sonner",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/sonner.tsx",
+    "exports": [
+      "Toaster"
+    ],
+    "props": [
+      "classNames",
+      "toast",
+      "description",
+      "actionButton",
+      "cancelButton"
+    ],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 5,
+    "usedBy": [
+      "apps/admin/src/components/providers/portal-providers.tsx",
+      "apps/customer/src/components/providers/providers.tsx",
+      "apps/portal/src/components/providers/portal-providers.tsx",
+      "packages/ui/src/components/patterns/command-palette.stories.tsx",
+      "packages/ui/src/components/ui/sonner.stories.tsx"
+    ]
+  },
+  {
+    "name": "spinner",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/spinner.tsx",
+    "exports": [
+      "Spinner"
+    ],
+    "props": [
+      "variants",
+      "size",
+      "sm",
+      "default",
+      "lg",
+      "defaultVariants",
+      "size"
+    ],
+    "variants": [
+      "size: {",
+      "size: \"default\","
+    ],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 8,
+    "usedBy": [
+      "apps/admin/src/components/layout/suspense-loading.tsx",
+      "apps/admin/src/components/shell/notification-bell.tsx",
+      "apps/portal/src/components/actions/actions-inbox.tsx",
+      "apps/portal/src/components/dashboard/widgets/notifications-widget.tsx",
+      "apps/portal/src/components/layout/suspense-loading.tsx",
+      "apps/portal/src/components/shell/notification-bell.tsx",
+      "apps/portal/src/components/timesheet/backdated-request.tsx",
+      "packages/ui/src/components/ui/spinner.stories.tsx"
+    ]
+  },
+  {
+    "name": "switch",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/switch.tsx",
+    "exports": [
+      "Switch"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 10,
+    "usedBy": [
+      "apps/admin/src/components/admin/feature-flag-table.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/developer/webhooks-panel.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+      "apps/customer/src/components/account/notification-preferences.tsx",
+      "apps/portal/src/components/calendar/timesheet-calendar.tsx",
+      "apps/portal/src/components/reports/report-detail.tsx",
+      "apps/portal/src/components/settings/notification-preferences.tsx",
+      "packages/ui/src/components/ui/switch.stories.tsx"
+    ]
+  },
+  {
+    "name": "table",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/table.tsx",
+    "exports": [
+      "Table",
+      "TableHeader",
+      "TableBody",
+      "TableFooter",
+      "TableHead",
+      "TableRow",
+      "TableCell",
+      "TableCaption"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 12,
+    "usedBy": [
+      "apps/admin/src/components/admin/compliance/compliance-tabs.tsx",
+      "apps/customer/src/app/(app)/invoices/[id]/page.tsx",
+      "apps/customer/src/app/(app)/invoices/page.tsx",
+      "apps/customer/src/app/(app)/projects/page.tsx",
+      "apps/customer/src/app/(app)/support/page.tsx",
+      "apps/portal/src/components/attendance/attendance-dashboard.tsx",
+      "apps/portal/src/components/leave/leave-dashboard.tsx",
+      "apps/portal/src/components/performance/performance-dashboard.tsx",
+      "apps/portal/src/components/recruitment/recruitment-dashboard.tsx",
+      "apps/portal/src/components/workplace/workplace-dashboard.tsx",
+      "packages/ui/src/components/patterns/data-table.tsx",
+      "packages/ui/src/components/ui/table.stories.tsx"
+    ]
+  },
+  {
+    "name": "tabs",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/tabs.tsx",
+    "exports": [
+      "Tabs",
+      "TabsList",
+      "TabsTrigger",
+      "TabsContent"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 19,
+    "usedBy": [
+      "apps/admin/src/app/(admin)/profile/page.tsx",
+      "apps/admin/src/components/developer/developer-console.tsx",
+      "apps/admin/src/components/localization/localization-console.tsx",
+      "apps/admin/src/components/user-access/user-access-panel.tsx",
+      "apps/admin/src/components/white-label/white-label-tabs.tsx",
+      "apps/customer/src/app/(app)/profile/page.tsx",
+      "apps/portal/src/components/crm/company-detail-tabs.tsx",
+      "apps/portal/src/components/crm/contact-detail-tabs.tsx",
+      "apps/portal/src/components/crm/lead-detail-tabs.tsx",
+      "apps/portal/src/components/employees/employee-detail-tabs.tsx",
+      "apps/portal/src/components/help/help-tabs.tsx",
+      "apps/portal/src/components/profile/profile-tabs.tsx",
+      "apps/portal/src/components/projects/project-detail-tabs.tsx",
+      "apps/portal/src/components/reports/report-detail.tsx",
+      "apps/portal/src/components/sales/deal-detail-tabs.tsx",
+      "apps/portal/src/components/settings/settings-tabs.tsx",
+      "apps/portal/src/components/talentory/talentory-tabs.tsx",
+      "apps/portal/src/components/wbs/wbs-tabs.tsx",
+      "packages/ui/src/components/ui/tabs.stories.tsx"
+    ]
+  },
+  {
+    "name": "textarea",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/textarea.tsx",
+    "exports": [
+      "Textarea"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 21,
+    "usedBy": [
+      "apps/admin/src/components/admin/payment-refund-action.tsx",
+      "apps/admin/src/components/admin/sso-manager.tsx",
+      "apps/admin/src/components/admin/tenant-lifecycle-actions.tsx",
+      "apps/admin/src/components/localization/translation-editor.tsx",
+      "apps/admin/src/components/roles/role-editor.tsx",
+      "apps/admin/src/components/white-label/email-branding.tsx",
+      "apps/admin/src/components/workflows/workflow-detail.tsx",
+      "apps/customer/src/components/support/new-ticket-form.tsx",
+      "apps/portal/src/components/actions/actions-inbox.tsx",
+      "apps/portal/src/components/assistant/assistant-chat.tsx",
+      "apps/portal/src/components/crm/activity-create-dialog.tsx",
+      "apps/portal/src/components/help/support-tickets.tsx",
+      "apps/portal/src/components/projects/project-kanban.tsx",
+      "apps/portal/src/components/reports/reports-list.tsx",
+      "apps/portal/src/components/requests/approval-flow.tsx",
+      "apps/portal/src/components/requests/request-project-form.tsx",
+      "apps/portal/src/components/sales/my-task-panel.tsx",
+      "apps/portal/src/components/talentory/claims-list.tsx",
+      "apps/portal/src/components/timesheet/backdated-request.tsx",
+      "apps/portal/src/components/timesheet/week-editor.tsx",
+      "packages/ui/src/components/patterns/dynamic-field.tsx"
+    ]
+  },
+  {
+    "name": "tooltip",
+    "layer": "primitive",
+    "file": "packages/ui/src/components/ui/tooltip.tsx",
+    "exports": [
+      "Tooltip",
+      "TooltipTrigger",
+      "TooltipContent",
+      "TooltipProvider"
+    ],
+    "props": [],
+    "variants": [],
+    "hasStory": true,
+    "hasSpec": false,
+    "usageCount": 2,
+    "usedBy": [
+      "apps/admin/src/components/shell/tablet-nav.tsx",
+      "packages/ui/src/components/ui/tooltip.stories.tsx"
+    ]
+  }
+]

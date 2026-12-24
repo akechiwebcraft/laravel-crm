@@ -1,0 +1,17 @@
+{
+  "portal": {
+    "portal": 406528,
+    "root": 267264
+  },
+  "admin": {
+    "admin": 340992,
+    "root": 240640
+  },
+  "customer": {
+    "app": 377856,
+    "root": 267264
+  },
+  "marketing": {
+    "root": 21504
+  }
+}

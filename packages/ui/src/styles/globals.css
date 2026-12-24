@@ -1,0 +1,287 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * AKechi CRM Enterprise Design System — design tokens
+ * Tailwind CSS v4 (CSS-first). Tokens are CSS variables; the @theme inline
+ * block maps them to Tailwind utility namespaces (bg-*, text-*, border-*, …).
+ * Brand: indigo. Two themes: light (default) and dark (.dark class).
+ */
+
+@custom-variant dark (&:is(.dark *));
+
+/* ───────────────────────── Light theme (default) ───────────────────────── */
+:root {
+  --radius: 0.625rem; /* 10px — matches legacy --radius */
+
+  /* Surfaces & text */
+  --background: oklch(0.985 0.003 264);
+  --foreground: oklch(0.21 0.03 264);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.03 264);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.03 264);
+
+  /* Brand — indigo (#4f46e5 family).
+     `text-primary` on `bg-accent` is the active-nav-item pairing in the
+     customer portal, and at 0.546 it measured 4.45:1 in-browser — just under
+     AA, on 12 pages. One lightness step fixes it (4.58:1) and also lifts
+     white-on-primary buttons. Note the gate's own oklch->sRGB conversion put
+     the accent at #eef1ff while Chrome rendered #e9eafa; the value here is
+     solved against what the browser actually paints. */
+  --primary: oklch(0.54 0.215 277);
+  --primary-foreground: oklch(0.985 0 0);
+
+  --secondary: oklch(0.967 0.005 265);
+  --secondary-foreground: oklch(0.31 0.03 264);
+  --muted: oklch(0.967 0.005 265);
+  /* Was oklch(0.55 …) = #6c727e. That clears WCAG AA against pure white
+     (4.83:1) but NOT against the tinted surfaces it is actually rendered on —
+     4.48:1 on #f6f6f8, 4.39:1 on #f2f4f8, 4.32:1 on #f1f2f5 — i.e. the token
+     was validated against the wrong background. A live axe crawl found this on
+     246 of 385 page/viewport combinations across portal and admin, by far the
+     largest accessibility defect in the product. Dropping lightness one step to
+     0.54 (#696f7b) clears AA on every surface (4.51–5.05:1) and is visually
+     indistinguishable. Light mode had never been checked: the CI gate at the
+     time (scripts/check-dark-contrast.mjs) only read the portal's `.dark`
+     block. It has since been replaced by scripts/check-contrast.mjs, which
+     covers all five token surfaces in both themes. */
+  --muted-foreground: oklch(0.54 0.02 264);
+  --accent: oklch(0.96 0.02 277);
+  --accent-foreground: oklch(0.42 0.16 277);
+
+  /* Semantic.
+     Same correction as the light --muted-foreground above, for the same reason:
+     these are used as text (`text-warning`), as fills behind their foreground
+     token (`bg-warning`), and as text on a 5–15% tint of themselves (the Alert
+     and soft-Badge variants). All three reduce to one constraint — 4.5:1 against
+     white — which none of the originals met (warning 2.15:1, success 2.71:1,
+     info 2.93:1, destructive 3.63:1 at worst). Lightness lowered at constant
+     chroma and hue until the 15% tint (the binding case) clears AA.
+     --warning-foreground flips from dark ink to near-white: the amber fill is
+     now dark enough that dark ink on it would fail. */
+  --destructive: oklch(0.505 0.22 27);
+  --destructive-foreground: oklch(0.985 0 0);
+  --success: oklch(0.475 0.17 152);
+  --success-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.51 0.16 70);
+  --warning-foreground: oklch(0.985 0 0);
+  --info: oklch(0.5 0.17 250);
+  --info-foreground: oklch(0.985 0 0);
+
+  /* Lines & fields. --border is decoration (dividers, card edges); --input is
+     the *boundary of a form control* and is the only thing identifying an
+     Input/Select/Textarea/Checkbox, so WCAG 1.4.11 wants 3:1 against the
+     surface behind it. The two tokens used to share one value at 1.27:1.
+     --input is now darkened to clear 3:1; --border stays light. */
+  --border: oklch(0.92 0.006 265);
+  --input: oklch(0.665 0.006 265);
+  --ring: oklch(0.546 0.215 277);
+
+  /* Charts — distinct, accessible categorical hues */
+  --chart-1: oklch(0.546 0.215 277);
+  --chart-2: oklch(0.62 0.17 184);
+  --chart-3: oklch(0.72 0.16 70);
+  --chart-4: oklch(0.62 0.17 152);
+  --chart-5: oklch(0.64 0.21 13);
+
+  /* Sidebar (dark navigation shell — matches legacy --sidebar-bg) */
+  --sidebar: oklch(0.23 0.03 274);
+  --sidebar-foreground: oklch(0.82 0.02 274);
+  --sidebar-primary: oklch(0.546 0.215 277);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.3 0.03 274);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.3 0.03 274);
+  --sidebar-ring: oklch(0.546 0.215 277);
+
+  /* Elevation */
+  --shadow-color: 240 23% 12%;
+}
+
+/* ───────────────────────────── Dark theme ──────────────────────────────── */
+.dark {
+  --background: oklch(0.16 0.02 274);
+  --foreground: oklch(0.96 0.005 264);
+  --card: oklch(0.2 0.025 274);
+  --card-foreground: oklch(0.96 0.005 264);
+  --popover: oklch(0.2 0.025 274);
+  --popover-foreground: oklch(0.96 0.005 264);
+
+  /* 0.62 put `text-primary` on `bg-accent` — the active nav item — at 3.56:1
+     in dark mode, the same pairing that measured 4.45:1 in light. */
+  --primary: oklch(0.695 0.2 277);
+  --primary-foreground: oklch(0.16 0.02 274);
+
+  --secondary: oklch(0.27 0.025 274);
+  --secondary-foreground: oklch(0.96 0.005 264);
+  --muted: oklch(0.27 0.025 274);
+  --muted-foreground: oklch(0.7 0.02 274);
+  --accent: oklch(0.3 0.04 277);
+  --accent-foreground: oklch(0.92 0.02 277);
+
+  /* As in the portal's dark block: a light fill in a dark theme needs dark ink.
+     success/warning/info already did; --destructive-foreground was still
+     near-white, which made the red's two requirements contradictory (light
+     enough to read as text on the dark card, dark enough behind white ink). */
+  --destructive: oklch(0.665 0.2 25);
+  --destructive-foreground: oklch(0.16 0.02 274);
+  --success: oklch(0.68 0.16 152);
+  --success-foreground: oklch(0.16 0.02 274);
+  --warning: oklch(0.78 0.15 70);
+  --warning-foreground: oklch(0.2 0.04 70);
+  --info: oklch(0.68 0.15 250);
+  --info-foreground: oklch(0.16 0.02 274);
+
+  --border: oklch(1 0 0 / 10%);
+  /* 14% gave form-control borders 1.51:1 against the card — see the light
+     block's note. 34% clears WCAG 1.4.11's 3:1. */
+  --input: oklch(1 0 0 / 34%);
+  --ring: oklch(0.62 0.2 277);
+
+  --chart-1: oklch(0.62 0.2 277);
+  --chart-2: oklch(0.68 0.15 184);
+  --chart-3: oklch(0.78 0.15 70);
+  --chart-4: oklch(0.68 0.16 152);
+  --chart-5: oklch(0.7 0.19 13);
+
+  --sidebar: oklch(0.14 0.02 274);
+  --sidebar-foreground: oklch(0.82 0.02 274);
+  --sidebar-primary: oklch(0.62 0.2 277);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.24 0.03 274);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 8%);
+  --sidebar-ring: oklch(0.62 0.2 277);
+
+  --shadow-color: 0 0% 0%;
+}
+
+/* ───────────────── Theme mapping → Tailwind utility namespaces ──────────── */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Radius scale */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  /* Typography */
+  --font-sans: var(--font-sans, ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+  --font-mono: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace);
+
+  --text-2xs: 0.6875rem; /* 11px — overline / table meta */
+  --text-2xs--line-height: 1rem;
+
+  /* Elevation tokens */
+  --shadow-xs: 0 1px 2px hsl(var(--shadow-color) / 0.06);
+  --shadow-sm: 0 1px 2px hsl(var(--shadow-color) / 0.06),
+    0 1px 3px hsl(var(--shadow-color) / 0.05);
+  --shadow-md: 0 2px 4px hsl(var(--shadow-color) / 0.05),
+    0 4px 16px hsl(var(--shadow-color) / 0.05);
+  --shadow-lg: 0 8px 24px hsl(var(--shadow-color) / 0.08);
+  --shadow-xl: 0 16px 48px hsl(var(--shadow-color) / 0.12);
+}
+
+/* ───────────────────────────── Base layer ──────────────────────────────── */
+@layer base {
+  * {
+    border-color: var(--color-border);
+    outline-color: color-mix(in oklch, var(--color-ring) 50%, transparent);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 650;
+    letter-spacing: -0.011em;
+  }
+
+  /* Visible, consistent keyboard focus everywhere (WCAG 2.4.7) */
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  /* Honor reduced-motion preferences (WCAG 2.3.3) */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Utility: accessible visually-hidden content (screen-reader only) */
+@utility sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

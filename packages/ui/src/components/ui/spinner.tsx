@@ -1,0 +1,46 @@
+import * as React from "react";
+import { cva, type VariantProps } from "class-variance-authority";
+import { Loader2 } from "lucide-react";
+
+import { cn } from "@/lib/utils";
+
+const spinnerVariants = cva("animate-spin text-current", {
+  variants: {
+    size: {
+      sm: "size-4",
+      default: "size-6",
+      lg: "size-8",
+    },
+  },
+  defaultVariants: {
+    size: "default",
+  },
+});
+
+export interface SpinnerProps
+  extends React.ComponentProps<"span">,
+    VariantProps<typeof spinnerVariants> {
+  /** Accessible label announced to screen readers. */
+  label?: string;
+}
+
+function Spinner({
+  className,
+  size,
+  label = "Loading",
+  ...props
+}: SpinnerProps) {
+  return (
+    <span
+      data-slot="spinner"
+      role="status"
+      className={cn("inline-flex items-center justify-center", className)}
+      {...props}
+    >
+      <Loader2 className={cn(spinnerVariants({ size }))} aria-hidden="true" />
+      <span className="sr-only">{label}</span>
+    </span>
+  );
+}
+
+export { Spinner, spinnerVariants };

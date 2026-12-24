@@ -1,0 +1,39 @@
+{
+  "name": "@rocketcrm/web",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/web/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "outputs": ["{projectRoot}/.next"],
+      "dependsOn": ["^build"],
+      "options": {
+        "command": "next build",
+        "cwd": "apps/web",
+        "env": { "NODE_ENV": "production" }
+      }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": { "command": "next dev -p 3500", "cwd": "apps/web" }
+    },
+    "start": {
+      "executor": "nx:run-commands",
+      "options": { "command": "next start -p 3500", "cwd": "apps/web" }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsc -p tsconfig.json --noEmit", "cwd": "apps/web" }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": { "command": "jest --config jest.config.js", "cwd": "apps/web" }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": { "command": "eslint \"src/**/*.{ts,tsx}\"", "cwd": "apps/web" }
+    }
+  },
+  "tags": ["scope:web", "type:app"]
+}

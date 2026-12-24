@@ -1,0 +1,524 @@
+[
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/access-requests/create-access-request-dialog.tsx",
+    "line": 53,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/admin/invoice-actions.tsx",
+    "line": 88,
+    "snippet": "<Dialog open={action !== null} onOpenChange={(o) => { if (!o && !busy) { setAction(null); setError(null); } }}>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/admin/src/components/admin/invoice-actions.tsx",
+    "line": 64,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/admin/payment-refund-action.tsx",
+    "line": 63,
+    "snippet": "<Dialog open={open} onOpenChange={(o) => { if (!o && !busy) { setOpen(false); setError(null); } }}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/admin/sso-manager.tsx",
+    "line": 433,
+    "snippet": "<Dialog open={dialogOpen} onOpenChange={setDialogOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/admin/tenant-lifecycle-actions.tsx",
+    "line": 82,
+    "snippet": "<Dialog open={action !== null} onOpenChange={(o) => { if (!o && !busy) { setAction(null); setError(null); } }}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/developer/api-keys-panel.tsx",
+    "line": 194,
+    "snippet": "<Dialog"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/developer/api-keys-panel.tsx",
+    "line": 297,
+    "snippet": "<Dialog"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/developer/oauth-clients.tsx",
+    "line": 114,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/developer/webhooks-panel.tsx",
+    "line": 337,
+    "snippet": "<Dialog open={showCreate} onOpenChange={setShowCreate}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/integrations/integration-hub.tsx",
+    "line": 174,
+    "snippet": "<Dialog open={integration !== null} onOpenChange={(o) => !o && onClose()}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/localization/localization-console.tsx",
+    "line": 339,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/localization/translation-editor.tsx",
+    "line": 152,
+    "snippet": "<Dialog open={open} onOpenChange={(o) => { setOpen(o); if (!o) setText(''); }}>"
+  },
+  {
+    "overlay": "Toaster",
+    "file": "apps/admin/src/components/providers/portal-providers.tsx",
+    "line": 39,
+    "snippet": "<Toaster richColors closeButton position=\"bottom-right\" />"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/provisioning/provision-tenant-wizard.tsx",
+    "line": 122,
+    "snippet": "<Dialog"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/roles/create-role-dialog.tsx",
+    "line": 63,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/roles/role-editor.tsx",
+    "line": 354,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/roles/role-editor.tsx",
+    "line": 393,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Sheet",
+    "file": "apps/admin/src/components/shell/mobile-nav.tsx",
+    "line": 43,
+    "snippet": "<Sheet open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/admin/src/components/shell/notification-bell.tsx",
+    "line": 74,
+    "snippet": "<Popover>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/admin/src/components/shell/switcher-base.tsx",
+    "line": 53,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Tooltip",
+    "file": "apps/admin/src/components/shell/tablet-nav.tsx",
+    "line": 43,
+    "snippet": "<Tooltip key={item.key}>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/admin/src/components/shell/theme-switcher.tsx",
+    "line": 29,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/admin/src/components/shell/user-menu.tsx",
+    "line": 79,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/user-access/user-access-panel.tsx",
+    "line": 295,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/user-access/user-access-panel.tsx",
+    "line": 475,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/white-label/deployment-wizard.tsx",
+    "line": 45,
+    "snippet": "<Dialog"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/admin/src/components/workflows/create-workflow-dialog.tsx",
+    "line": 71,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Toaster",
+    "file": "apps/customer/src/components/providers/providers.tsx",
+    "line": 15,
+    "snippet": "<Toaster richColors position=\"top-right\" />"
+  },
+  {
+    "overlay": "Sheet",
+    "file": "apps/customer/src/components/shell/app-shell.tsx",
+    "line": 58,
+    "snippet": "<Sheet open={mobileOpen} onOpenChange={setMobileOpen}>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/customer/src/components/shell/user-menu.tsx",
+    "line": 58,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/activity-create-dialog.tsx",
+    "line": 76,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/crm/companies-advanced-filter.tsx",
+    "line": 60,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/company-create-dialog.tsx",
+    "line": 68,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/company-import-button.tsx",
+    "line": 48,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/contact-create-dialog.tsx",
+    "line": 65,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/contact-import-button.tsx",
+    "line": 48,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/crm/contacts-advanced-filter.tsx",
+    "line": 59,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/lead-create-dialog.tsx",
+    "line": 72,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/lead-import-button.tsx",
+    "line": 52,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/crm/leads-advanced-filter.tsx",
+    "line": 66,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/crm/leads-bulk-table.tsx",
+    "line": 168,
+    "snippet": "<Dialog open={pending !== null} onOpenChange={(open) => !open && setPending(null)}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/crm/leads-custom-field-filter.tsx",
+    "line": 56,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/employees/employee-import-button.tsx",
+    "line": 48,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/help/support-tickets.tsx",
+    "line": 78,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/projects/project-import-button.tsx",
+    "line": 48,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/projects/project-kanban.tsx",
+    "line": 74,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/projects/sort-popover.tsx",
+    "line": 38,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Toaster",
+    "file": "apps/portal/src/components/providers/portal-providers.tsx",
+    "line": 42,
+    "snippet": "<Toaster richColors closeButton position=\"bottom-right\" />"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/reports/dashboard-view.tsx",
+    "line": 308,
+    "snippet": "<Dialog open={addOpen} onOpenChange={setAddOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/reports/dashboards-list.tsx",
+    "line": 131,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/reports/report-detail.tsx",
+    "line": 389,
+    "snippet": "<Dialog open={scheduleOpen} onOpenChange={setScheduleOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/reports/reports-list.tsx",
+    "line": 164,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/sales/member-engagements.tsx",
+    "line": 53,
+    "snippet": "<Dialog open onOpenChange={(next) => !next && onClose()}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/sales/my-task-panel.tsx",
+    "line": 106,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/sales/views-popover.tsx",
+    "line": 38,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Command",
+    "file": "apps/portal/src/components/search/command-results.tsx",
+    "line": 15,
+    "snippet": "<Command className=\"size-4\" />"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/settings/api-keys.tsx",
+    "line": 75,
+    "snippet": "<Dialog open={open} onOpenChange={closeDialog}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/settings/field-manager.tsx",
+    "line": 136,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/settings/team-settings.tsx",
+    "line": 179,
+    "snippet": "<Dialog"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/shared/record-history.tsx",
+    "line": 160,
+    "snippet": "<Dialog open={restoreTarget != null} onOpenChange={(open) => !open && setRestoreTarget(null)}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/shell/favorites-rail-button.tsx",
+    "line": 37,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Sheet",
+    "file": "apps/portal/src/components/shell/mobile-nav.tsx",
+    "line": 98,
+    "snippet": "<Sheet open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/shell/more-modules.tsx",
+    "line": 49,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/shell/notification-bell.tsx",
+    "line": 74,
+    "snippet": "<Popover>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/portal/src/components/shell/switcher-base.tsx",
+    "line": 53,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/portal/src/components/shell/theme-switcher.tsx",
+    "line": 29,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "apps/portal/src/components/shell/user-menu.tsx",
+    "line": 80,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/talentory/claims-list.tsx",
+    "line": 78,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/tasks/backlog-bulk-list.tsx",
+    "line": 219,
+    "snippet": "<Dialog open={pending !== null} onOpenChange={(open) => !open && setPending(null)}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "apps/portal/src/components/tasks/task-filter-bar.tsx",
+    "line": 168,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/tasks/task-import-button.tsx",
+    "line": 53,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/tasks/task-time-panel.tsx",
+    "line": 97,
+    "snippet": "<Dialog open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "apps/portal/src/components/timesheet/backdated-request.tsx",
+    "line": 219,
+    "snippet": "<Dialog"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "packages/ui/src/components/patterns/accessible-board.tsx",
+    "line": 156,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "packages/ui/src/components/patterns/combobox.tsx",
+    "line": 66,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Command",
+    "file": "packages/ui/src/components/patterns/combobox.tsx",
+    "line": 97,
+    "snippet": "<Command>"
+  },
+  {
+    "overlay": "CommandDialog",
+    "file": "packages/ui/src/components/patterns/command-palette.tsx",
+    "line": 57,
+    "snippet": "<CommandDialog open={open} onOpenChange={onOpenChange}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "packages/ui/src/components/patterns/date-picker.tsx",
+    "line": 68,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "packages/ui/src/components/patterns/date-picker.tsx",
+    "line": 146,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "packages/ui/src/components/patterns/saved-view-switcher.tsx",
+    "line": 113,
+    "snippet": "<Dialog open={saveOpen} onOpenChange={setSaveOpen}>"
+  },
+  {
+    "overlay": "DropdownMenu",
+    "file": "packages/ui/src/components/patterns/saved-view-switcher.tsx",
+    "line": 78,
+    "snippet": "<DropdownMenu>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "packages/ui/src/components/patterns/session-expiry-watcher.tsx",
+    "line": 155,
+    "snippet": "<Dialog open={warning} onOpenChange={(open) => !open && staySignedIn()}>"
+  },
+  {
+    "overlay": "Popover",
+    "file": "packages/ui/src/components/patterns/user-avatar-picker.tsx",
+    "line": 106,
+    "snippet": "<Popover open={open} onOpenChange={setOpen}>"
+  },
+  {
+    "overlay": "Command",
+    "file": "packages/ui/src/components/patterns/user-avatar-picker.tsx",
+    "line": 127,
+    "snippet": "<Command>"
+  },
+  {
+    "overlay": "Dialog",
+    "file": "packages/ui/src/components/ui/command.tsx",
+    "line": 46,
+    "snippet": "<Dialog {...props}>"
+  },
+  {
+    "overlay": "Command",
+    "file": "packages/ui/src/components/ui/command.tsx",
+    "line": 55,
+    "snippet": "<Command"
+  }
+]

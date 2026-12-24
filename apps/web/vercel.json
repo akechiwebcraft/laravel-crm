@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "cd ../.. && npm install",
+  "buildCommand": "cd ../.. && npm run db:generate && DATABASE_URL=\"$DATABASE_URL_UNPOOLED\" npm run db:deploy && npm run db:seed && npx nx build @rocketcrm/web"
+}

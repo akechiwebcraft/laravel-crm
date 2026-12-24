@@ -1,0 +1,114 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+out/
+tmp/
+*.tsbuildinfo
+storybook-static/
+.next/
+
+# Nx
+.nx/cache
+.nx/workspace-data
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Prisma
+**/prisma/*.db
+**/prisma/*.db-journal
+# Generated Prisma clients (per-service custom output; regenerated on demand)
+services/*/generated/
+packages/*/generated/
+# Cross-service seed handoff (doc 11) — resolved user ids for a given DB pair,
+# not portable across environments; each seed run regenerates it.
+services/*/prisma/.seed-manifest.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# Playwright
+e2e/test-results/
+e2e/playwright-report/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.DS_Store
+
+# Docker
+docker-data/
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# OS
+Thumbs.db
+
+# `website/` is a DIFFERENT product's repository that happens to sit inside this
+# directory — its own .git, its own remote (Algoryq-One), its own tree. Without
+# this line `git add -A` stages it as an embedded repo, which commits a gitlink
+# nobody can clone. Ignored so it cannot be swept in by accident.
+website/
+
+# Audit crawl screenshots (2026-08-05/06 production-readiness audit).
+# 377 PNGs / ~26 MB, regenerable with `node scripts/visual-audit.mjs`. The
+# structured results next to them (visual-audit*.json, api/components/overlays)
+# are committed — those are what the report cites and what a diff can review.
+docs/audit/shots/
+
+.vercel
+.env*
+.env.vercel.*
+
+# Example settings hold no secrets, so they are kept (".env*" above hides them).
+!.env.example
+!.env.local.example
+.env.bak*
+
+# Laravel API (apps/api): its own .gitignore covers vendor/ and .env. "logs/"
+# above would also hide the empty folder Laravel writes its log to.
+!apps/api/storage/logs/
+*.sqlite
+*.sql.gz
+
+# This repository holds the UI (apps/web) and the Laravel API (apps/api) only.
+# The old Node backend, and the frontends that only work with it, stay on disk
+# but are not uploaded.
+/services/
+/apps/gateway/
+/apps/portal/
+/apps/admin/
+/apps/customer/
+/apps/marketing/
+/packages/authz/
+/infrastructure/
+/e2e/
+/docker-compose*.yml
+
+# Local run output
+.run-logs/
+
+# Reference screenshots and personal files, not used by the app.
+/screens/

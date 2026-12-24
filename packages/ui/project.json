@@ -1,0 +1,26 @@
+{
+  "name": "@rocketcrm/ui",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/ui/src",
+  "projectType": "library",
+  "targets": {
+    "storybook": {
+      "executor": "nx:run-commands",
+      "options": { "command": "storybook dev -p 6006", "cwd": "packages/ui" }
+    },
+    "build-storybook": {
+      "executor": "nx:run-commands",
+      "outputs": ["{projectRoot}/storybook-static"],
+      "options": { "command": "storybook build", "cwd": "packages/ui" }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsc -p tsconfig.json --noEmit", "cwd": "packages/ui" }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": { "command": "jest --config jest.config.js --coverage", "cwd": "packages/ui" }
+    }
+  },
+  "tags": ["scope:web", "type:lib"]
+}

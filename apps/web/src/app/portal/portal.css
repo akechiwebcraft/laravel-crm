@@ -1,0 +1,205 @@
+/*
+ * Portal branch stylesheet — ported from apps/portal/src/app/globals.css as
+ * part of the single-app collapse (docs/MASTER_PROGRESS.md, 2026-09-29).
+ *
+ * The design tokens, Tailwind v4 import and base layer all live in the shared
+ * design system (@rocketcrm/ui). We re-export it here and then tell Tailwind
+ * which files to scan for utility classes: this app's source AND the UI
+ * package's source (it ships as TS, so its classes must be discovered here).
+ * Scoped to the /portal branch only (imported from app/portal/layout.tsx),
+ * same reasoning as (marketing)/marketing.css — the admin/app branches will
+ * get their own re-skin when they're ported.
+ *
+ * Below the import, the portal re-skins the shared tokens to the "Projectile"
+ * visual language: deep-navy chrome, white icon rail, violet accents and soft
+ * lavender surfaces. Only variables are overridden — every @rocketcrm/ui
+ * component picks the new palette up automatically.
+ */
+@import "@rocketcrm/ui/styles.css";
+
+/* One level deeper than the source file (apps/web/src/app/portal/ vs
+   apps/portal/src/app/): "../.." reaches this app's src/, "../../../../../"
+   reaches the repo root. */
+@source "../../**/*.{ts,tsx}";
+@source "../../../../../packages/ui/src/**/*.{ts,tsx}";
+
+/* ─────────────────── Projectile theme — light (default) ────────────────── */
+:root {
+  --radius: 0.75rem;
+
+  /* Surfaces & text */
+  --background: #f6f6f8;
+  --foreground: #2f3849;
+  --card: #ffffff;
+  --card-foreground: #2f3849;
+  --popover: #ffffff;
+  --popover-foreground: #2f3849;
+
+  /* Brand chrome — deep navy (primary actions, header band) */
+  --primary: #2e3b4e;
+  --primary-foreground: #ffffff;
+
+  --secondary: #eef0f4;
+  --secondary-foreground: #3c4557;
+  --muted: #f1f2f5;
+  /* Was #6b7280: 4.83:1 on white but only 4.48:1 on #f6f6f8 and 4.32:1 on
+     --muted itself (#f1f2f5), so it failed WCAG AA on the very surface it is
+     paired with. #686f7c clears AA on all three (5.06 / 4.68 / 4.52) with no
+     perceptible visual change. Mirrors the same correction to the shared
+     @rocketcrm/ui light token. */
+  --muted-foreground: #686f7c;
+
+  /* Violet accent — active/selected states, links, highlights */
+  --accent: #f7effb;
+  --accent-foreground: #8326a9;
+
+  /* Semantic.
+     Each of these is used BOTH as text (`text-success`) and as a fill behind
+     white text (`bg-success`) — and, via the Alert/Badge variants, as text on a
+     5–15% tint of itself. Those are all the same constraint: the colour must
+     clear 4.5:1 against white. The previous values were picked for vividness and
+     cleared none of it — warning was 2.43:1 at worst, info 2.81:1. Darkened at
+     constant hue and saturation to the AA threshold; the 15% tint is the binding
+     case (worst ratios now 4.51 / 4.52 / 4.51 / 4.51). */
+  --destructive: #a24543;
+  --destructive-foreground: #ffffff;
+  --success: #317037;
+  --success-foreground: #ffffff;
+  --warning: #a24812;
+  --warning-foreground: #ffffff;
+  --info: #0d59d8;
+  --info-foreground: #ffffff;
+
+  /* Lines & fields.
+     --border is decoration (dividers, card edges). --input is the *boundary of
+     a form control* — the only thing identifying an Input/Select/Textarea/
+     Checkbox, so WCAG 1.4.11 wants 3:1 against the surface behind it. It was
+     1.38:1. Darkened to clear 3:1; --border is deliberately left light. */
+  --border: #e6e7ec;
+  --input: #8d93ab;
+  --ring: #8326a9;
+
+  /* Sidebar — white icon rail */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #4b5563;
+  --sidebar-primary: #2e3b4e;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #efe9f4;
+  --sidebar-accent-foreground: #1f2734;
+  --sidebar-border: #e6e7ec;
+  --sidebar-ring: #8326a9;
+}
+
+/* ─────────────────────── Projectile theme — dark ───────────────────────── */
+.dark {
+  --background: #171d28;
+  --foreground: #e8eaf0;
+  --card: #1f2735;
+  --card-foreground: #e8eaf0;
+  --popover: #1f2735;
+  --popover-foreground: #e8eaf0;
+
+  /* `text-primary` appears 18 times in this app (icons, accents, chat bubbles),
+     and at #47566d on a #1f2735 card that rendered at 2.01:1 — effectively
+     invisible. Same resolution as --destructive below: in a dark theme the
+     colour has to be light enough to read, which means the fill takes dark ink.
+     Every other semantic token in this block already works that way, so primary
+     joining them is the consistent choice, not an exception. (The live crawl
+     never caught this: it only exercises light mode.) */
+  --primary: #899ab3;
+  --primary-foreground: #10161f;
+
+  --secondary: #2a3342;
+  --secondary-foreground: #e8eaf0;
+  --muted: #2a3342;
+  --muted-foreground: #9aa3b2;
+
+  --accent: #3a2a44;
+  --accent-foreground: #d9a8ec;
+
+  /* Dark mode flips the constraint: these must be light enough to read as text
+     on the dark surfaces (and on 5-15% tints of themselves), which means the
+     fill needs DARK ink. success/warning/info already did that; --destructive
+     was the lone hold-out on white ink, which made its two requirements
+     contradictory — no red satisfies "light enough to read on #1f2735" and
+     "dark enough for white ink" at once. It now matches its siblings.
+     Lightened in oklch (constant chroma) rather than HSL, which would have
+     washed the red out to pink. */
+  --destructive: #ed817d;
+  --destructive-foreground: #10161f;
+  --success: #5eb465;
+  --success-foreground: #10161f;
+  --warning: #ef8748;
+  --warning-foreground: #10161f;
+  --info: #67a3ff;
+  --info-foreground: #10161f;
+
+  --border: rgba(255, 255, 255, 0.1);
+  /* 0.14 gave form-control borders 1.56:1 against the card — see the light
+     block's note. 0.34 clears WCAG 1.4.11's 3:1. */
+  --input: rgba(255, 255, 255, 0.34);
+  --ring: #b06cd0;
+
+  --sidebar: #1c2330;
+  --sidebar-foreground: #b6bdc9;
+  --sidebar-primary: #47566d;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #34293e;
+  --sidebar-accent-foreground: #f1e6f8;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: #b06cd0;
+}
+
+/*
+ * Portal-only utility colors (registered with Tailwind so `bg-header`,
+ * `text-brand`, `bg-brand-soft`, … work in app code):
+ *  - header      the deep-navy chrome band
+ *  - brand       Projectile violet (links, selected text, underlines)
+ *  - brand-soft  lavender wash behind selected rows / facts panels
+ */
+:root {
+  --header: #2e3b4e;
+  --header-foreground: #ffffff;
+  --brand: #8326a9;
+  --brand-strong: #5d1f7c;
+  --brand-soft: #faf3fc;
+  --success-soft: #e9f6ea;
+  --success-soft-foreground: #2f7a36;
+}
+.dark {
+  --header: #141a24;
+  --header-foreground: #f1f3f7;
+  --brand: #c07bdc;
+  --brand-strong: #d9a8ec;
+  --brand-soft: #33253d;
+  --success-soft: #23372a;
+  --success-soft-foreground: #86caa0;
+}
+
+@theme inline {
+  --color-header: var(--header);
+  --color-header-foreground: var(--header-foreground);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-success-soft: var(--success-soft);
+  --color-success-soft-foreground: var(--success-soft-foreground);
+}
+
+/* Portal-specific base tweaks */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Projectile headings are a touch rounder/heavier than the shared default. */
+h1,
+h2,
+h3 {
+  letter-spacing: -0.006em;
+}

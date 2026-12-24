@@ -1,0 +1,45 @@
+# What NOT to upload to Vercel.
+#
+# The CLI uploads the working directory, not the git tree, and this is an Nx
+# monorepo with 31 services and 6 apps — each with installed dependencies and
+# build output on disk. Only one app is deployed from here (apps/web, the
+# merged marketing + CRM app; see apps/web/vercel.json), and everything it
+# needs is rebuilt remotely.
+#
+# What must STAY uploaded, and why:
+#   - every workspace's package.json, because the root package-lock.json and
+#     the "workspaces" globs in package.json cover packages/*, services/*,
+#     apps/* and e2e. `npm install` resolves against that whole set, so a
+#     missing member is an install failure, not a smaller install.
+#   - packages/db/prisma/**, which the build's `prisma generate` and
+#     `prisma migrate deploy` both read.
+
+# Dependencies and build output — reinstalled and regenerated remotely.
+node_modules
+.next
+out
+dist
+build
+*.tsbuildinfo
+.nx
+coverage
+storybook-static
+playwright-report
+test-results
+
+# packages/db's generated Prisma client — `npm run db:build` regenerates it,
+# and the Windows query-engine DLL in there is useless on Vercel's Linux.
+packages/db/generated
+
+# Local-only
+.vercel
+.env
+.env.*
+.vscode
+.idea
+
+# The Laravel API (PHP). Vercel builds only apps/web; this needs its own PHP host.
+/apps/api
+
+# 46 MB of loose git objects the build never reads.
+.git

@@ -1,0 +1,87 @@
+/*
+ * Marketing site global stylesheet — standalone styling (independent of the
+ * @rocketcrm/ui admin design system). Tailwind v4 with an inline theme: a
+ * modern dark-first palette with a violet→indigo brand accent.
+ */
+@import "tailwindcss";
+
+@source "../**/*.{ts,tsx}";
+
+@theme {
+  --color-bg: #07070b;
+  --color-bg-soft: #0e0e17;
+  --color-surface: #14141f;
+  --color-surface-2: #1b1b29;
+  --color-border: #26263a;
+  /* --color-border is decoration (section rules, card edges, the sticky
+     header's underline) and is exempt from contrast requirements. The contact
+     form's inputs were borrowing it as their *boundary*, though, at 1.30:1 —
+     and a field's boundary is the only thing identifying it, which WCAG 1.4.11
+     puts at 3:1. This is that boundary, and clears 3:1 on all four surfaces
+     the form can sit on (3.60 / 3.43 / 3.27 / 3.04). */
+  --color-border-strong: #636396;
+  --color-fg: #f5f5fa;
+  --color-fg-muted: #a3a3b8;
+  /* Was #6c6c84, which failed WCAG AA everywhere it was used: 3.58:1 on
+     --color-surface, 3.76:1 on --color-bg-soft, 3.94:1 on --color-bg (needs
+     4.5:1 for normal text). It carries the footer text, the tagline and blog
+     dates. #7c7c98 clears AA on all three surfaces (4.52 / 4.75 / 4.97) while
+     staying visibly subordinate to --color-fg-muted. */
+  --color-fg-subtle: #7c7c98;
+
+  /* Was #7c5cff, which gave white button text only 4.34:1 — under the 4.5:1
+     AA threshold — on every primary CTA on the site, including "Get a demo".
+     Darkened ~3% to reach 4.59:1; the shift is visually imperceptible and
+     --color-brand-600 (#6b46f0, 5.59:1) is still darker, so hover states keep
+     deepening as designed. Decorative uses (glows, gradients) are unaffected
+     by the change in any perceptible way. */
+  --color-brand: #7859f7;
+  --color-brand-600: #6b46f0;
+  --color-brand-400: #9d83ff;
+  --color-accent: #22d3ee;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  --shadow-glow: 0 0 80px -20px rgba(124, 92, 255, 0.5);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-brand) 40%, transparent);
+  }
+}
+
+@layer utilities {
+  /* Brand gradient text */
+  .text-gradient {
+    background-image: linear-gradient(120deg, var(--color-brand-400), var(--color-accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Subtle radial spotlight used behind hero sections */
+  .bg-spotlight {
+    background:
+      radial-gradient(60rem 40rem at 50% -10%, color-mix(in oklab, var(--color-brand) 22%, transparent), transparent 70%),
+      radial-gradient(40rem 30rem at 90% 10%, color-mix(in oklab, var(--color-accent) 12%, transparent), transparent 70%);
+  }
+
+  .border-hairline {
+    border: 1px solid var(--color-border);
+  }
+}

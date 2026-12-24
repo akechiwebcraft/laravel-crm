@@ -1,0 +1,12 @@
+{
+  "//": "ts-node config for prisma/seed.ts. The package's own tsconfig is scoped to src/ with rootDir ./src, which the seed (in prisma/) and the permission catalog it imports (in services/authorization-service/) both sit outside of — so they get their own root and include list here rather than widening the build config.",
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "../..",
+    "noEmit": true
+  },
+  "include": [
+    "prisma/seed.ts",
+    "../../services/authorization-service/prisma/permission-catalog.ts"
+  ]
+}
