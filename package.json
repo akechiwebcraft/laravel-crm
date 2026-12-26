@@ -53,6 +53,7 @@
     "web:dev": "nx run @rocketcrm/web:serve",
     "web:build": "nx run @rocketcrm/web:build",
     "web:start": "nx run @rocketcrm/web:start",
+    "hostinger:build": "npm run db:generate && nx build @rocketcrm/web && node -e \"require('fs').cpSync('apps/web/.next/static','apps/web/.next/standalone/apps/web/.next/static',{recursive:true})\"",
     "db:generate": "npm run --workspace=@rocketcrm/db prisma:generate",
     "db:build": "npm run --workspace=@rocketcrm/db prisma:generate && tsc -p packages/db/tsconfig.json",
     "db:migrate": "npm run --workspace=@rocketcrm/db prisma:migrate",

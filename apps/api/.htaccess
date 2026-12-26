@@ -1,0 +1,26 @@
+# Root .htaccess for shared hosting where the docroot is the project root
+# (not public/). Two jobs:
+#   1. Block web access to secrets and Laravel internals.
+#   2. Route everything else into public/, where Laravel's front controller
+#      and its own .htaccess live (so /api/... works without a /public prefix).
+
+# Block all dotfiles (.env, .git, .gitignore, ...)
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block Laravel internals from direct web access. Blocks the project's
+    # private storage/ directory; served files go through public/storage
+    # (the symlink), which the rewrite below handles.
+    RewriteRule ^(app|bootstrap|config|database|routes|storage|tests|vendor|node_modules)/ - [F,L]
+
+    # Block project meta files
+    RewriteRule ^(artisan|composer\.(json|lock)|package(-lock)?\.json|vite\.config\.js|phpunit\.xml)$ - [F,L]
+
+    # Send everything else into public/ (skip requests already prefixed)
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
